@@ -1,5 +1,5 @@
 {
-  "version": "2026.11.26",
+  "version": "2026.11.29",
   "creators": {
     "Brian Nevison": {
       "avatar": "https://yt3.ggpht.com/94uH3ZB9jYxhdNO4WFrUIeYupKwZ5Buap0z0RqZF0l4bRsexgIuYl-IJwDJDcCID1ccVMSM_=s240-c-k-c0x00ffffff-no-rj"
@@ -22,6 +22,9 @@
     "TOBU Fitness": {
       "avatar": "https://yt3.ggpht.com/cQcfEIE9cEZcxLvD-j7aZ2igmfVLMepZmQH6M5s6cDH-jFvfYe1drEhy9_pcTqJaVb87H_1xQw=s240-c-k-c0x00ffffff-no-rj"
     },
+    "The Ultimate Athlete Project": {
+      "avatar": "https://yt3.ggpht.com/ytc/AIdro_myFY40TxIcTjMfluz72tZPwCtdB_gTAN8fbUZrBUnVFA=s240-c-k-c0x00ffffff-no-rj"
+    },
     "UFA": {
       "avatar": "https://yt3.ggpht.com/Jw3ytS4Jysya1c8TqKdMY5yr3OhOkVG-_TYOd40xMfwuLjP3Qq2ep2Xl0Iu80ezYsHK5paBcrw=s240-c-k-c0x00ffffff-no-rj"
     },
@@ -42,6 +45,92 @@
     }
   },
   "videos": [
+    {
+      "id": "ultimate-frisbee-agility-drill-tight-curve-sprint",
+      "title": "Ultimate Frisbee Agility Drill: Tight Curve Sprint",
+      "embedURL": "https://www.youtube.com/watch?v=l_zjaZHfA-4",
+      "platform": "youtube",
+      "category": "strategy",
+      "durationSeconds": 101,
+      "dateAdded": "2026-11-29",
+      "description": "✅ Training Programs for Ultimate Frisbee:",
+      "creator": "Brian Nevison"
+    },
+    {
+      "id": "how-to-break-the-mark-more-in-ultimate-frisbee",
+      "title": "How to break the mark more in ultimate frisbee",
+      "embedURL": "https://www.youtube.com/watch?v=oMApQ4G37bM",
+      "platform": "youtube",
+      "category": "strategy",
+      "durationSeconds": 37,
+      "dateAdded": "2026-11-29",
+      "creator": "Eric Deng"
+    },
+    {
+      "id": "copy-this-top-level-cutting-pattern-in-ultimate-frisbee",
+      "title": "Copy This Top-Level Cutting Pattern in Ultimate Frisbee",
+      "embedURL": "https://www.youtube.com/watch?v=o6DY3SM6qes",
+      "platform": "youtube",
+      "category": "strategy",
+      "durationSeconds": 43,
+      "dateAdded": "2026-11-29",
+      "creator": "Eric Deng"
+    },
+    {
+      "id": "hip-mobility-strength-for-ultimate-frisbee",
+      "title": "Hip Mobility & Strength for Ultimate Frisbee",
+      "embedURL": "https://www.youtube.com/watch?v=-mBAklosIVo",
+      "platform": "youtube",
+      "category": "strategy",
+      "durationSeconds": 46,
+      "dateAdded": "2026-11-29",
+      "description": "🥏 Less Pain, More Power for Ultimate Frisbee:",
+      "creator": "Brian Nevison"
+    },
+    {
+      "id": "the-best-way-to-catch-a-pancake-in-ultimate-frisbee",
+      "title": "The Best Way to Catch a Pancake in Ultimate Frisbee",
+      "embedURL": "https://www.youtube.com/watch?v=gO0cgqhVyaM",
+      "platform": "youtube",
+      "category": "strategy",
+      "durationSeconds": 52,
+      "dateAdded": "2026-11-29",
+      "description": "I show the intricacy of how to catch a pancake in ultimate frisbee",
+      "creator": "Kurt Gibson"
+    },
+    {
+      "id": "want-to-get-good-at-ultimate-watch-this-guy-play",
+      "title": "Want to Get Good at Ultimate? Watch This Guy Play",
+      "embedURL": "https://www.youtube.com/watch?v=u3GLoTiDfGM",
+      "platform": "youtube",
+      "category": "strategy",
+      "durationSeconds": 67,
+      "dateAdded": "2026-11-29",
+      "description": "If you want to get good at Ultimate, watch John Randolph play.",
+      "creator": "Kurt Gibson"
+    },
+    {
+      "id": "my-favorite-focused-throwing-practice-for-ultimate-frisbee",
+      "title": "My Favorite Focused Throwing Practice for Ultimate Frisbee",
+      "embedURL": "https://www.youtube.com/watch?v=DFMKclIs9_8",
+      "platform": "youtube",
+      "category": "strategy",
+      "durationSeconds": 599,
+      "dateAdded": "2026-11-29",
+      "description": "Apply here to join Rowan's Throwing Academy:",
+      "creator": "Rowan McDonnell"
+    },
+    {
+      "id": "common-frisbee-throwing-error-over-rotation-in-the-wind-up",
+      "title": "Common Frisbee Throwing Error - Over Rotation in the Wind Up",
+      "embedURL": "https://www.youtube.com/watch?v=Ilryo5qBU6U",
+      "platform": "youtube",
+      "category": "strategy",
+      "durationSeconds": 84,
+      "dateAdded": "2026-11-29",
+      "description": "When you're trying to throw the disc straight, a common error is to over-rotate in your windup.",
+      "creator": "The Ultimate Athlete Project"
+    },
     {
       "id": "3-key-principles-of-the-wfdf-rules-of-ultimate",
       "title": "3 Key Principles of the WFDF Rules of Ultimate",
