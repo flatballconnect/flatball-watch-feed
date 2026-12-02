@@ -1,11 +1,11 @@
 {
-  "version": 1,
+  "version": 2,
   "numbers": [
     {
       "id": "game-to",
       "rule": "4.2",
       "clause": "4.2",
-      "level": "medium",
+      "level": "easy",
       "prompt": "A game is finished and won by the first team to score ___ goals.",
       "answer": "fifteen (15)",
       "wrong": [
@@ -33,7 +33,7 @@
       "id": "players-max",
       "rule": "5.1",
       "clause": "5.1",
-      "level": "medium",
+      "level": "easy",
       "prompt": "Each team will put a maximum of ___ players and a minimum of five (5) players on the field during each point.",
       "answer": "seven (7)",
       "wrong": [
@@ -89,7 +89,7 @@
       "id": "stall-to",
       "rule": "9.1",
       "clause": "9.1",
-      "level": "medium",
+      "level": "easy",
       "prompt": "The marker administers a stall count on the thrower by announcing “Stalling” and then counting from one (1) to ___. The interval between the start of each number in the stall count must be at least one (1) second.",
       "answer": "ten (10)",
       "wrong": [
@@ -126,20 +126,6 @@
         "five (5) metres"
       ],
       "why": "The marker may only start and continue a stall count when: … They are within three (3) metres of the thrower’s pivot point, or the pivot location if the thrower is not at that location; and"
-    },
-    {
-      "id": "new-marker",
-      "rule": "9.4",
-      "clause": "9.4",
-      "level": "medium",
-      "prompt": "If the marker moves beyond the appropriate three (3) metre radius, or a different player becomes the marker, the stall count must be restarted at ___.",
-      "answer": "“Stalling one (1)”",
-      "wrong": [
-        "maximum nine (9)",
-        "“Stalling eight (8)”",
-        "maximum six (6)"
-      ],
-      "why": "If the marker moves beyond the appropriate three (3) metre radius, or a different player becomes the marker, the stall count must be restarted at “Stalling one (1)”."
     },
     {
       "id": "restart-defence",
@@ -198,48 +184,6 @@
       "why": "After a stoppage in play the stall count is resumed as follows: … After all other calls, including “pick”, the stall count restarts at maximum six (6)."
     },
     {
-      "id": "obstruction-distance",
-      "rule": "2.7",
-      "clause": "2.7",
-      "level": "hard",
-      "prompt": "The immediate surroundings of the playing field shall be kept clear of movable objects. If play is obstructed by non-players or objects within ___ of the perimeter line, any obstructed player or thrower in possession may call “Violation”.",
-      "answer": "three (3) metres",
-      "wrong": [
-        "one (1) metre",
-        "five (5) metres",
-        "ten (10) metres"
-      ],
-      "why": "The immediate surroundings of the playing field shall be kept clear of movable objects. If play is obstructed by non-players or objects within three (3) metres of the perimeter line, any obstructed player or thrower in possession may call “Violation”."
-    },
-    {
-      "id": "contact-restart",
-      "rule": "17.6",
-      "clause": "17.6.1.3",
-      "level": "hard",
-      "prompt": "If a Defensive Throwing Foul occurs prior to the thrower releasing the pass and not during the throwing motion, the thrower may choose to call a contact infraction, by calling “Contact”. After a contact infraction that is not contested, play does not stop and the marker must resume the stall count at ___.",
-      "answer": "one (1)",
-      "wrong": [
-        "six (6)",
-        "eight (8)",
-        "nine (9)"
-      ],
-      "why": "If a Defensive Throwing Foul occurs prior to the thrower releasing the pass and not during the throwing motion, the thrower may choose to call a contact infraction, by calling “Contact”. After a contact infraction that is not contested, play does not stop and the marker must resume the stall count at one (1)."
-    },
-    {
-      "id": "indirect-delay",
-      "rule": "17.8",
-      "clause": "17.8.1.1",
-      "level": "hard",
-      "prompt": "Prior to making the \"Indirect Foul\" call, the player may delay the call up to ___ to determine if the breach will affect the play.",
-      "answer": "two (2) seconds",
-      "wrong": [
-        "one (1) second",
-        "three (3) seconds",
-        "five (5) seconds"
-      ],
-      "why": "Prior to making the \"Indirect Foul\" call, the player may delay the call up to two (2) seconds to determine if the breach will affect the play."
-    },
-    {
       "id": "double-team",
       "rule": "18.1",
       "clause": "18.1.1.5",
@@ -268,34 +212,6 @@
       "why": "After all marking infractions listed in 18.1.1 and where play has not stopped, the marker must resume the stall count with the number last fully uttered before the call, minus one (1)."
     },
     {
-      "id": "pick-delay",
-      "rule": "18.3",
-      "clause": "18.3.1.1",
-      "level": "hard",
-      "prompt": "Prior to making the \"Pick\" call, the defender may delay the call up to ___ to determine if the obstruction will affect the play.",
-      "answer": "two (2) seconds",
-      "wrong": [
-        "one (1) second",
-        "three (3) seconds",
-        "five (5) seconds"
-      ],
-      "why": "Prior to making the \"Pick\" call, the defender may delay the call up to two (2) seconds to determine if the obstruction will affect the play."
-    },
-    {
-      "id": "bleeding",
-      "rule": "19.2",
-      "clause": "19.2.1.2",
-      "level": "hard",
-      "prompt": "A player who has an issue regarding an open or bleeding wound has ___ seconds to effectively address the issue. If they need additional time to address the issue, they must choose either to be substituted, or to charge their own team with a time-out.",
-      "answer": "seventy (70)",
-      "wrong": [
-        "sixty (60)",
-        "seventy-five (75)",
-        "ninety (90)"
-      ],
-      "why": "A player who has an issue regarding an open or bleeding wound has seventy (70) seconds to effectively address the issue. If they need additional time to address the issue, they must choose either to be substituted, or to charge their own team with a time-out."
-    },
-    {
       "id": "timeout-length",
       "rule": "20.3",
       "clause": "20.3",
@@ -322,38 +238,24 @@
         "maximum six (6)"
       ],
       "why": "After the pull only a thrower with possession of the disc may call a time-out. The time-out starts when the “T” is formed, and lasts seventy-five (75) seconds. After such a time-out: … The stall count restarts at maximum nine (9). However if the marker has been switched, the stall count restarts at “Stalling one (1)”."
-    },
-    {
-      "id": "no-timeouts-left",
-      "rule": "20.4",
-      "clause": "20.4",
-      "level": "hard",
-      "prompt": "If the thrower attempts to call a time-out while play is live and when their team has no remaining time-outs, play is stopped. The marker must add ___ to the stall count they would have restarted play on before restarting play with a check. If this results in a stall count of ten (10) or above, this is a \"stall-out\" turnover.",
-      "answer": "two (2) seconds",
-      "wrong": [
-        "one (1) second",
-        "three (3) seconds",
-        "five (5) seconds"
-      ],
-      "why": "If the thrower attempts to call a time-out while play is live and when their team has no remaining time-outs, play is stopped. The marker must add two (2) seconds to the stall count they would have restarted play on before restarting play with a check. If this results in a stall count of ten (10) or above, this is a \"stall-out\" turnover."
     }
   ],
   "scenarios": [
     {
       "id": "pull-out-untouched",
-      "level": "hard",
+      "level": "medium",
       "draft": true,
       "prompt": "The pull sails out of bounds without touching the field or any player. Where does the offence start?",
       "answer": "At the brick mark nearest the end zone they defend, or on the central zone nearest where it went out — their choice",
       "wrong": [
         "Only at the brick mark",
         "On the goal line they are defending",
-        "It is re-pulled"
+        "It is pulled again"
       ],
       "rules": [
         "7.12"
       ],
-      "why": "The brick option must be signalled before the disc is picked up."
+      "why": "A pull that lands out untouched gives the offence the brick option, signalled before anyone picks the disc up."
     },
     {
       "id": "pull-rolls-out",
@@ -373,12 +275,12 @@
     },
     {
       "id": "dropped-pull",
-      "level": "hard",
+      "level": "easy",
       "draft": true,
       "prompt": "A receiver touches the pull in the air, and it falls to the ground. What happens?",
       "answer": "Turnover: a dropped pull",
       "wrong": [
-        "Play on — any receiver may now pick it up",
+        "Nothing: the offence takes it where it lands",
         "The pull is taken again",
         "The offence takes it at the brick mark"
       ],
@@ -386,7 +288,7 @@
         "7.8",
         "13.1"
       ],
-      "why": "Once the offence touches a pull in the air, they must establish possession."
+      "why": "Once the offence touches a pull in the air, they must catch it."
     },
     {
       "id": "offside-pull",
@@ -402,7 +304,57 @@
       "rules": [
         "7.5"
       ],
-      "why": "No check is needed after an offside call."
+      "why": "The offence lets it land, then takes a brick, with no check needed."
+    },
+    {
+      "id": "coin-toss-choice",
+      "level": "easy",
+      "draft": true,
+      "prompt": "Before the game, your captain wins the flip and chooses to receive the first pull. What does the other team choose?",
+      "answer": "Which end zone to defend first",
+      "wrong": [
+        "Nothing: the winner made the only choice",
+        "Who receives the pull in the second half",
+        "Who pulls after the first goal"
+      ],
+      "rules": [
+        "6.1",
+        "6.2"
+      ],
+      "why": "One team picks pull or end, the other gets the other choice, and both swap at half time."
+    },
+    {
+      "id": "defence-touches-pull",
+      "level": "medium",
+      "draft": true,
+      "prompt": "The wind blows the pull back, and a defender catches it before it lands or any receiver touches it. What can the offence do?",
+      "answer": "Ask for the pull to be taken again",
+      "wrong": [
+        "Take the disc where the defender caught it",
+        "Nothing: once released, a pull is anyone’s disc",
+        "Nothing: the defence keep the disc"
+      ],
+      "rules": [
+        "7.7"
+      ],
+      "why": "No defender may touch a pull in the air until the offence or the ground has."
+    },
+    {
+      "id": "defender-stops-pull",
+      "level": "hard",
+      "draft": true,
+      "prompt": "The pull lands and rolls toward the end zone the offence defends. A defender stops it with a foot before any receiver touches it. Is that allowed?",
+      "answer": "Yes: once it has landed, anyone may stop a rolling disc",
+      "wrong": [
+        "No: the offence may ask for the pull to be taken again",
+        "No: the offence take the disc at the brick mark",
+        "Only if it is about to roll out of bounds"
+      ],
+      "rules": [
+        "7.7",
+        "8.4"
+      ],
+      "why": "Only touching a pull in the air is barred; stopping it on the ground is fine, as long as it isn’t knocked a long way."
     },
     {
       "id": "contested-stall-completed",
@@ -419,7 +371,7 @@
         "13.4",
         "9.5"
       ],
-      "why": "A contested stall-out restarts at eight."
+      "why": "A contested stall-out goes back to the thrower at eight."
     },
     {
       "id": "contested-stall-incomplete",
@@ -428,9 +380,9 @@
       "prompt": "The thrower contests a stall-out, but also threw, and the pass fell incomplete. What happens?",
       "answer": "The turnover stands; play restarts with a check",
       "wrong": [
-        "The disc goes back to the thrower at eight",
-        "The disc goes back to the thrower at one",
-        "The point is replayed"
+        "The disc goes back to the thrower at “Stalling eight”",
+        "The disc goes back to the thrower at “Stalling one”",
+        "Play on: the other team picks it up without a check"
       ],
       "rules": [
         "13.4"
@@ -438,8 +390,627 @@
       "why": "Throwing anyway and missing leaves the turnover in place."
     },
     {
-      "id": "strip-in-endzone",
+      "id": "fast-count-incomplete",
+      "level": "medium",
+      "draft": true,
+      "prompt": "The thrower calls “Fast count”, then throws, and the pass is incomplete. What happens?",
+      "answer": "The turnover stands",
+      "wrong": [
+        "The disc goes back to the thrower",
+        "The disc goes back to the thrower, one count lower",
+        "The disc goes back to the thrower at “Stalling one”"
+      ],
+      "rules": [
+        "18.1"
+      ],
+      "why": "Once you throw, a marking call no longer changes anything."
+    },
+    {
+      "id": "straddle-fix",
+      "level": "medium",
+      "draft": true,
+      "prompt": "You are marking at “Stalling five”, with your feet either side of the thrower’s pivot foot. The thrower calls “Straddle” and keeps the disc. What do you do?",
+      "answer": "Fix your feet, then carry on counting from four",
+      "wrong": [
+        "Stop play: it restarts with a check at “Stalling six”",
+        "Fix your feet, then start again at “Stalling one”",
+        "Keep counting from five while you fix your feet"
+      ],
+      "rules": [
+        "18.1"
+      ],
+      "why": "A marking call doesn’t stop play: fix the mark first, then count on from one less than your last number."
+    },
+    {
+      "id": "stall-ten-started",
+      "level": "easy",
+      "draft": true,
+      "prompt": "The marker has already started to say “ten” when the thrower, still holding the disc, throws a pass that is caught. What happens?",
+      "answer": "Turnover: the disc had to be gone before “ten” began",
+      "wrong": [
+        "The catch stands: “ten” wasn’t finished",
+        "Play on: a pass in the air can’t be stalled",
+        "The count goes back to nine"
+      ],
+      "rules": [
+        "13.2"
+      ],
+      "why": "The thrower must let go before the marker starts to say “ten”, not before they finish it."
+    },
+    {
+      "id": "marker-switch",
+      "level": "medium",
+      "draft": true,
+      "prompt": "At “Stalling seven”, a different defender takes over as the marker. Where does the new marker start the count?",
+      "answer": "At “Stalling one”",
+      "wrong": [
+        "At seven: they carry on the count",
+        "At eight",
+        "At six"
+      ],
+      "rules": [
+        "9.4"
+      ],
+      "why": "A new marker, or one who moved more than 3 metres away, starts again from one."
+    },
+    {
+      "id": "vision",
+      "level": "easy",
+      "draft": true,
+      "prompt": "The marker waves a hand right in front of the thrower’s eyes on purpose. What can the thrower call?",
+      "answer": "“Vision”: a marking infraction",
+      "wrong": [
+        "Nothing: blocking the view is part of marking",
+        "“Foul”",
+        "“Contact”"
+      ],
+      "rules": [
+        "18.1"
+      ],
+      "why": "A defender may not use their body to block the thrower’s view on purpose."
+    },
+    {
+      "id": "wrapping-arms-out",
+      "level": "medium",
+      "draft": true,
+      "prompt": "The marker stands with both arms stretched out wide to stop the thrower breaking one way. Is that allowed?",
+      "answer": "Yes, as long as they keep a disc’s width from the thrower and don’t wrap around them",
+      "wrong": [
+        "No: the marker’s arms must stay down",
+        "No: arms out wide count as blocking the view",
+        "Only against a thrower who is standing still"
+      ],
+      "rules": [
+        "18.1"
+      ],
+      "why": "Arms out to force a side are fine; wrapping is reaching around within a disc’s width of the body."
+    },
+    {
+      "id": "disc-space-thrower-moves",
+      "level": "medium",
+      "draft": true,
+      "prompt": "You mark legally, but the thrower pivots right up against you, so your hand ends up closer than a disc’s width to their body. They call “Disc space”. Is it an infraction?",
+      "answer": "No: the thrower’s own movement caused it",
+      "wrong": [
+        "Yes: closer than a disc’s width is always disc space",
+        "Yes, but the count doesn’t drop",
+        "Only if your hand touched them"
+      ],
+      "rules": [
+        "18.1"
+      ],
+      "why": "Disc space, like wrapping, isn’t an infraction when the thrower’s movement alone caused it."
+    },
+    {
+      "id": "marking-call-receiver",
+      "level": "medium",
+      "draft": true,
+      "prompt": "A receiver sees the marker straddling the thrower’s pivot and shouts “Straddle”. What happens?",
+      "answer": "Nothing yet: only the thrower can make that call, though a team-mate may point it out",
+      "wrong": [
+        "The count drops by two",
+        "Play stops for a check",
+        "The defence may call a violation on the receiver"
+      ],
+      "rules": [
+        "15.5"
+      ],
+      "why": "Marking calls belong to the thrower, except a double team, which anyone on offence may call."
+    },
+    {
+      "id": "double-team-who",
+      "level": "medium",
+      "draft": true,
+      "prompt": "A second defender stands next to the thrower, guarding nobody else. Who may call the double team?",
+      "answer": "Any player on offence",
+      "wrong": [
+        "Only the thrower",
+        "Only the thrower or the captain",
+        "Any player on either team"
+      ],
+      "rules": [
+        "15.5",
+        "18.1"
+      ],
+      "why": "Most marking calls are the thrower’s alone, but anyone on offence may call a double team."
+    },
+    {
+      "id": "double-team-zone",
       "level": "hard",
+      "draft": true,
+      "prompt": "Against a zone, a receiver cuts close to the thrower, and a second defender follows within 3 metres of the thrower, trying to stop a pass to that receiver. Is it a double team?",
+      "answer": "No: that defender is guarding the receiver",
+      "wrong": [
+        "Yes: two defenders are within 3 metres of the thrower",
+        "Yes, unless they keep running through",
+        "Yes, if their arms are up toward the thrower"
+      ],
+      "rules": [
+        "18.1"
+      ],
+      "why": "A second defender may be near the thrower as long as they are guarding another player."
+    },
+    {
+      "id": "check-moving",
+      "level": "medium",
+      "draft": true,
+      "prompt": "Play stopped for a foul. As the disc is checked in, your team-mate is already jogging toward the end zone, and the thrower hits them for a catch. The defence calls a violation. What happens?",
+      "answer": "The catch doesn’t count: the disc goes back to the thrower for another check",
+      "wrong": [
+        "The catch stands: the disc was already checked in",
+        "Turnover: the offence broke the check",
+        "The catch stands, but the receiver walks back to where they were"
+      ],
+      "rules": [
+        "10.7"
+      ],
+      "why": "Everyone stays still until the check. After this call a pass doesn’t count, caught or dropped."
+    },
+    {
+      "id": "check-no-defender",
+      "level": "easy",
+      "draft": true,
+      "prompt": "Play stopped for an injury. You have the disc, and no defender is within reach. How do you restart play?",
+      "answer": "Touch the disc to the ground; you may call “Disc In”",
+      "wrong": [
+        "Wait until a defender comes close enough to touch it",
+        "Just throw: the first pass restarts play",
+        "Tap the disc against the nearest defender"
+      ],
+      "rules": [
+        "10.6"
+      ],
+      "why": "A check needs a touch: a defender’s if one is in reach, otherwise the ground’s."
+    },
+    {
+      "id": "positions-after-call",
+      "level": "medium",
+      "draft": true,
+      "prompt": "Play stops for a foul on a cutter before any pass is thrown. Where do players stand for the check?",
+      "answer": "Where they were when the call was made",
+      "wrong": [
+        "Anywhere they like, as after a time-out",
+        "Where they were when the point started",
+        "The offence anywhere, then the defence"
+      ],
+      "rules": [
+        "10.2"
+      ],
+      "why": "Everyone goes back to where they stood at the call, so no one gains from the stoppage."
+    },
+    {
+      "id": "check-own-teammate",
+      "level": "medium",
+      "draft": true,
+      "prompt": "Just before a check, you notice your own team-mate is still moving. Can you call a violation?",
+      "answer": "No: a check violation can only be called on the other team",
+      "wrong": [
+        "Yes: anyone may call it",
+        "Yes, but only if you are the thrower",
+        "Yes, and the stall count drops by two"
+      ],
+      "rules": [
+        "10.7"
+      ],
+      "why": "A check violation is for an opponent moving or out of place, never your own side."
+    },
+    {
+      "id": "check-violation-count",
+      "level": "hard",
+      "draft": true,
+      "prompt": "Play stopped at “Stalling seven” for a contested foul, so the count is due to restart at “Stalling six”. Before the check, a defender moves, and the offence calls a violation. Where does the count restart?",
+      "answer": "Still at “Stalling six”",
+      "wrong": [
+        "At one: the defence broke the rule",
+        "At four: two off for the violation",
+        "At seven"
+      ],
+      "rules": [
+        "9.5",
+        "10.7"
+      ],
+      "why": "A violation about the check leaves the count where it was going to restart."
+    },
+    {
+      "id": "simultaneous-catch",
+      "level": "easy",
+      "draft": true,
+      "prompt": "A receiver and a defender catch the disc at exactly the same moment. Who has it?",
+      "answer": "The offence",
+      "wrong": [
+        "The defence",
+        "Neither: the disc goes back to the thrower",
+        "Whoever has more of the disc"
+      ],
+      "rules": [
+        "12.3"
+      ],
+      "why": "A tie in the catch goes to the offence."
+    },
+    {
+      "id": "toe-on-line",
+      "level": "easy",
+      "draft": true,
+      "prompt": "A receiver catches the disc in the air and lands with one foot on the sideline. What happens?",
+      "answer": "Turnover: the line is out of bounds",
+      "wrong": [
+        "Catch: part of the foot was in",
+        "Catch, if the other foot lands in",
+        "The disc goes back to the thrower"
+      ],
+      "rules": [
+        "11.1",
+        "11.4"
+      ],
+      "why": "The lines aren’t part of the field, so a foot on the line is out."
+    },
+    {
+      "id": "momentum-out",
+      "level": "medium",
+      "draft": true,
+      "prompt": "A receiver catches the disc, lands in bounds, then their momentum carries them out of bounds. What happens?",
+      "answer": "It is a catch; they put the disc into play where they crossed the line",
+      "wrong": [
+        "Turnover: they ended up out",
+        "It is a catch; they play on from where they stopped",
+        "The disc goes back to the thrower"
+      ],
+      "rules": [
+        "11.3"
+      ],
+      "why": "They landed in bounds first, so it’s a catch; they come back to where they went out."
+    },
+    {
+      "id": "airborne-goal",
+      "level": "easy",
+      "draft": true,
+      "prompt": "You leap from the central zone, catch the disc above the end zone, and land with both feet in it. Is it a goal?",
+      "answer": "Yes: what counts is where you first land after the catch",
+      "wrong": [
+        "No: you took off from the central zone",
+        "No: you were in the air when you caught it",
+        "Only once you set a pivot inside the end zone"
+      ],
+      "rules": [
+        "14.1"
+      ],
+      "why": "For a catch in the air the first landing decides; where you jumped from doesn’t matter."
+    },
+    {
+      "id": "endzone-first-foot-out",
+      "level": "medium",
+      "draft": true,
+      "prompt": "A receiver catches the disc in the air, lands in the central zone, and their momentum carries them into the end zone. What happens?",
+      "answer": "No goal; they put the disc into play at the nearest point on the goal line",
+      "wrong": [
+        "Goal",
+        "No goal; they play on from where they stopped",
+        "No goal; they go back to where they caught it"
+      ],
+      "rules": [
+        "14.1",
+        "14.3"
+      ],
+      "why": "A goal needs every ground contact of the catch in the end zone."
+    },
+    {
+      "id": "contested-goal",
+      "level": "medium",
+      "draft": true,
+      "prompt": "A receiver dives for a low pass in the end zone and calls “Goal”. The defender says the disc hit the ground first, and they cannot agree. What happens?",
+      "answer": "The disc goes back to the thrower",
+      "wrong": [
+        "The goal stands",
+        "The receiver keeps it on the goal line",
+        "The defence take it on the goal line"
+      ],
+      "rules": [
+        "1.12",
+        "14.2"
+      ],
+      "why": "When players can’t agree what happened, the disc goes back to the last thrower nobody disputes."
+    },
+    {
+      "id": "heel-on-goal-line",
+      "level": "easy",
+      "draft": true,
+      "prompt": "A receiver catches the disc with one foot in the end zone and the heel of the other on the goal line. Is it a goal?",
+      "answer": "No: the goal line is part of the central zone",
+      "wrong": [
+        "Yes: one foot is in the end zone",
+        "Yes: the goal line is part of the end zone",
+        "Only once they step fully into the end zone"
+      ],
+      "rules": [
+        "2.4",
+        "14.1"
+      ],
+      "why": "Every foot must be in the end zone, and the goal line isn’t."
+    },
+    {
+      "id": "callahan",
+      "level": "medium",
+      "draft": true,
+      "prompt": "A defender intercepts a pass while standing in the end zone their team is attacking. What happens?",
+      "answer": "A goal for the defender’s team",
+      "wrong": [
+        "They put it into play on the goal line",
+        "They put it into play where they caught it",
+        "No goal: a pass from an opponent can’t score"
+      ],
+      "rules": [
+        "14.1"
+      ],
+      "why": "A goal is any legal pass caught in your attacking end zone; it needn’t come from a team-mate."
+    },
+    {
+      "id": "clap-spike",
+      "level": "medium",
+      "draft": true,
+      "prompt": "In the end zone, a receiver claps the disc between their hands, holds it for a moment, then it slips out and hits the ground. What happens?",
+      "answer": "No goal: turnover, as the catch wasn’t held",
+      "wrong": [
+        "Goal: it was caught in the end zone",
+        "Goal, as long as both hands touched it",
+        "The disc goes back to the thrower"
+      ],
+      "rules": [
+        "14.1",
+        "13.1"
+      ],
+      "why": "A catch must be held for more than a noticeable instant to count."
+    },
+    {
+      "id": "goal-then-throw",
+      "level": "hard",
+      "draft": true,
+      "prompt": "A receiver catches the disc in the end zone without realising, and throws it on. The next pass is dropped. What happens?",
+      "answer": "It is a goal: the point ended with the catch",
+      "wrong": [
+        "Turnover: the next pass was dropped",
+        "No goal: the receiver must know they scored",
+        "The disc goes back to the receiver on the goal line"
+      ],
+      "rules": [
+        "14.1",
+        "14.4"
+      ],
+      "why": "A goal is scored the moment possession is made in the end zone; what follows is ignored."
+    },
+    {
+      "id": "greatest",
+      "level": "hard",
+      "draft": true,
+      "prompt": "You jump from in bounds, catch the disc above the sideline and throw it back in before you land out of bounds. A team-mate catches it. Does it count?",
+      "answer": "Yes: you stay in bounds until you land",
+      "wrong": [
+        "No: you were over the sideline when you caught it",
+        "No: you can’t throw while in the air",
+        "Only if you land in bounds"
+      ],
+      "rules": [
+        "11.3",
+        "18.2"
+      ],
+      "why": "An airborne player keeps the in-or-out status they jumped with until they land."
+    },
+    {
+      "id": "check-feet",
+      "level": "easy",
+      "draft": true,
+      "prompt": "A receiver makes a catch near the sideline, and a defender shouts “Check feet!”. Does play stop?",
+      "answer": "No: “Check feet” isn’t a call",
+      "wrong": [
+        "Yes: it means the catch was out",
+        "Yes, while the players look at the line",
+        "Only if the receiver agrees"
+      ],
+      "rules": [
+        "11.4"
+      ],
+      "why": "To stop play for a catch you think was out, you call “Out”."
+    },
+    {
+      "id": "spectator-returns-disc",
+      "level": "medium",
+      "draft": true,
+      "prompt": "The disc rolls far out of bounds. A spectator fetches it and hands it to the thrower, who is standing on the sideline. Can the thrower just play?",
+      "answer": "No: the thrower must carry the disc the last 3 metres to the field",
+      "wrong": [
+        "Yes: anyone may bring the disc back",
+        "No: non-players may never touch the disc",
+        "Yes, once the marker has touched it"
+      ],
+      "rules": [
+        "11.9"
+      ],
+      "why": "Non-players may fetch a disc more than 3 metres out, but the thrower carries it the last 3 metres."
+    },
+    {
+      "id": "turnover-defending-endzone",
+      "level": "hard",
+      "draft": true,
+      "prompt": "A long pass lands untouched in the end zone your team defends. Your team now has the disc. Where can you put it into play?",
+      "answer": "Where it stopped, or walk it up to the goal line — your first move decides",
+      "wrong": [
+        "Only on the goal line",
+        "Only at the brick mark",
+        "Only where it stopped"
+      ],
+      "rules": [
+        "13.11"
+      ],
+      "why": "Faking a pass or staying put keeps it where it stopped; moving off takes it to the goal line."
+    },
+    {
+      "id": "turnover-own-endzone",
+      "level": "medium",
+      "draft": true,
+      "prompt": "Just after receiving the pull, your team’s short pass is dropped in the end zone you defend. The other team picks it up. Where do they put it into play?",
+      "answer": "At the nearest point on the goal line",
+      "wrong": [
+        "Where it stopped, in the end zone",
+        "Where it stopped, or on the goal line — their choice",
+        "At the brick mark"
+      ],
+      "rules": [
+        "13.10"
+      ],
+      "why": "In the end zone a team is attacking, a turnover is always taken to the goal line; the choice is only in the one they defend."
+    },
+    {
+      "id": "intercept-handoff",
+      "level": "easy",
+      "draft": true,
+      "prompt": "A defender intercepts the disc and hands it to a team-mate to throw. Is that allowed?",
+      "answer": "No: the player who intercepts must keep possession",
+      "wrong": [
+        "Yes: after a turnover any player may pick it up",
+        "Yes, as long as play is still dead",
+        "Yes, if they hand it over where the disc stopped"
+      ],
+      "rules": [
+        "13.5"
+      ],
+      "why": "Whoever intercepts must keep the disc and throw it themselves."
+    },
+    {
+      "id": "handover",
+      "level": "easy",
+      "draft": true,
+      "prompt": "The thrower puts the disc straight into a team-mate’s hands, so it is never free of both of them. What happens?",
+      "answer": "Turnover: a handover",
+      "wrong": [
+        "Play on",
+        "A travel infraction",
+        "The marker restarts the count at one"
+      ],
+      "rules": [
+        "13.2"
+      ],
+      "why": "The disc must leave both players’ hands, even briefly, to count as a pass."
+    },
+    {
+      "id": "self-catch",
+      "level": "easy",
+      "draft": true,
+      "prompt": "The thrower throws, and catches their own pass before anyone else touches it. What happens?",
+      "answer": "Turnover: a self-catch",
+      "wrong": [
+        "Play on",
+        "A travel infraction",
+        "The pass is taken again"
+      ],
+      "rules": [
+        "13.2"
+      ],
+      "why": "You can’t catch your own pass unless someone else touches it first."
+    },
+    {
+      "id": "disc-bounces-back",
+      "level": "hard",
+      "draft": true,
+      "prompt": "Your throw hits a defender’s hand and pops straight back to you, and you catch it. What happens?",
+      "answer": "Play on: someone else touched it, so you may catch it",
+      "wrong": [
+        "Turnover: you caught your own pass",
+        "The defence get it: they touched it last",
+        "The disc goes back to you with the count at one"
+      ],
+      "rules": [
+        "13.2"
+      ],
+      "why": "Catching your own pass is a turnover only if nobody else touched it, or you bounced it off someone on purpose."
+    },
+    {
+      "id": "disc-slips",
+      "level": "hard",
+      "draft": true,
+      "prompt": "While pivoting, without faking or throwing, the thrower lets the disc slip from their hand and catches it again before it lands. Their pivot foot stays put. What happens?",
+      "answer": "Play on: a disc that slips isn’t a pass, so catching it is fine",
+      "wrong": [
+        "Turnover: they caught their own throw",
+        "Play stops for a check",
+        "Turnover, if it left their hand for more than a moment"
+      ],
+      "rules": [
+        "13.2"
+      ],
+      "why": "Catching your own disc is a turnover only after a pass or a fake; a slip is neither."
+    },
+    {
+      "id": "turnover-out-sideline",
+      "level": "easy",
+      "draft": true,
+      "prompt": "Your team’s pass flies out over the sideline in the central zone. Where does the other team put it into play?",
+      "answer": "On the field, where the disc went out",
+      "wrong": [
+        "At the brick mark",
+        "Where it stopped, out of bounds",
+        "Where your thrower stood"
+      ],
+      "rules": [
+        "13.8",
+        "11.8"
+      ],
+      "why": "After an out, play restarts on the field nearest to where the disc went out."
+    },
+    {
+      "id": "put-down-after-turnover",
+      "level": "medium",
+      "draft": true,
+      "prompt": "After a turnover, the player who picked up the disc puts it down so a team-mate with a better throw can take it. What happens?",
+      "answer": "The defence may call a violation: the first player takes it back, and play restarts with a check",
+      "wrong": [
+        "Turnover: the disc hit the ground",
+        "Nothing: anyone may pick it up after a turnover",
+        "The team-mate may take it, after a check"
+      ],
+      "rules": [
+        "13.6"
+      ],
+      "why": "Whoever picks up the disc after a turnover keeps it; putting it down doesn’t pass it on."
+    },
+    {
+      "id": "interception-lost",
+      "level": "hard",
+      "draft": true,
+      "prompt": "A defender dives and catches a pass, but the disc pops loose as they hit the ground. A team-mate picks it up to throw. Is that allowed?",
+      "answer": "Yes: the diver never had possession, so anyone on their team may take it",
+      "wrong": [
+        "No: the player who intercepts must keep it",
+        "No: the offence get the disc back",
+        "Only after a check"
+      ],
+      "rules": [
+        "13.5",
+        "12.1"
+      ],
+      "why": "Losing it on landing means no interception was made, so the rule on keeping it doesn’t apply."
+    },
+    {
+      "id": "strip-in-endzone",
+      "level": "medium",
       "draft": true,
       "prompt": "A receiver catches the disc in their attacking end zone, and a defender’s contact knocks it loose. The foul is accepted. What happens?",
       "answer": "A goal is awarded",
@@ -451,11 +1022,11 @@
       "rules": [
         "17.3"
       ],
-      "why": "A strip of what would have been a goal is a goal."
+      "why": "Knocking loose what would have been a goal gives the goal."
     },
     {
       "id": "receiving-foul-accepted",
-      "level": "hard",
+      "level": "medium",
       "draft": true,
       "prompt": "A defender fouls a receiver in the central zone as they reach for the disc, and it falls. The foul is accepted. What happens?",
       "answer": "The fouled receiver gets the disc where the foul happened; play restarts with a check",
@@ -466,30 +1037,31 @@
       ],
       "rules": [
         "17.2"
-      ]
+      ],
+      "why": "The fouled receiver gets the disc where the contact happened, as if they had caught it there."
     },
     {
       "id": "receiving-foul-contested",
-      "level": "hard",
+      "level": "medium",
       "draft": true,
       "prompt": "A receiver calls a foul on the defender who blocked the pass. The defender contests. What happens?",
       "answer": "The disc goes back to the thrower",
       "wrong": [
         "The block stands; the defence take the disc",
         "The receiver gets the disc where the foul happened",
-        "The point is replayed"
+        "The captains decide who gets it"
       ],
       "rules": [
         "17.2",
         "15.10"
       ],
-      "why": "A contested receiving foul goes back to the thrower."
+      "why": "A contested receiving foul gives neither side the disc, so it goes back to the thrower."
     },
     {
       "id": "force-out-endzone",
-      "level": "hard",
+      "level": "medium",
       "draft": true,
-      "prompt": "A receiver jumps for a catch over the end zone, is pushed by a defender, and lands out of bounds. The foul is accepted. What happens?",
+      "prompt": "A receiver leaps and catches the disc above the end zone, but a defender’s push sends them to land out of bounds. The foul is accepted. What happens?",
       "answer": "It is a goal",
       "wrong": [
         "Turnover: they landed out",
@@ -510,247 +1082,29 @@
       "wrong": [
         "Turnover: the receiver landed out",
         "The receiver keeps it where they crossed the line",
-        "The defence take it at the sideline"
+        "It counts as a catch: the push caused it"
       ],
       "rules": [
         "17.5"
-      ]
+      ],
+      "why": "Contested, a receiver pushed out sends the disc back to the thrower; one still in bounds keeps it."
     },
     {
-      "id": "simultaneous-catch",
-      "level": "hard",
+      "id": "boxing-out",
+      "level": "medium",
       "draft": true,
-      "prompt": "A receiver and a defender catch the disc at exactly the same moment. Who has it?",
-      "answer": "The offence",
+      "prompt": "You chase a long throw with your defender just behind you. You slow down to time your jump for the disc, and they run into your back. Who fouled?",
+      "answer": "Your defender: they could have avoided you",
       "wrong": [
-        "The defence",
-        "Neither: the disc goes back to the thrower",
-        "Whoever lands first"
+        "You: you slowed down in front of them",
+        "Nobody: you were both going for one spot",
+        "You, unless you caught the disc"
       ],
       "rules": [
-        "12.3"
-      ]
-    },
-    {
-      "id": "toe-on-line",
-      "level": "hard",
-      "draft": true,
-      "prompt": "A receiver catches the disc in the air and lands with one foot on the sideline. What happens?",
-      "answer": "Turnover: the line is out of bounds",
-      "wrong": [
-        "Catch: part of the foot was in",
-        "Catch, if the other foot lands in",
-        "The disc goes back to the thrower"
+        "12.6",
+        "12.7"
       ],
-      "rules": [
-        "11.1",
-        "11.4"
-      ],
-      "why": "The perimeter lines are not part of the playing field."
-    },
-    {
-      "id": "momentum-out",
-      "level": "hard",
-      "draft": true,
-      "prompt": "A receiver catches the disc, lands in bounds, then their momentum carries them out of bounds. What happens?",
-      "answer": "It is a catch; they put the disc into play where they crossed the line",
-      "wrong": [
-        "Turnover: they ended up out",
-        "It is a catch; they play on from where they stopped",
-        "The disc goes back to the thrower"
-      ],
-      "rules": [
-        "11.3"
-      ],
-      "why": "Their first contact was in bounds."
-    },
-    {
-      "id": "endzone-first-foot-out",
-      "level": "hard",
-      "draft": true,
-      "prompt": "A receiver catches the disc running, lands in the central zone, and their momentum carries them into the end zone. What happens?",
-      "answer": "No goal; they put the disc into play at the nearest point on the goal line",
-      "wrong": [
-        "Goal",
-        "No goal; they play on from where they stopped",
-        "No goal; they go back to where they caught it"
-      ],
-      "rules": [
-        "14.1",
-        "14.3"
-      ],
-      "why": "A goal needs every ground contact of the catch in the end zone."
-    },
-    {
-      "id": "turnover-defending-endzone",
-      "level": "hard",
-      "draft": true,
-      "prompt": "A long pass lands untouched in the end zone your team defends. Your team now has the disc. Where can you put it into play?",
-      "answer": "Where it stopped, or walk it up to the goal line — your first move decides",
-      "wrong": [
-        "Only on the goal line",
-        "Only at the brick mark",
-        "Only where it stopped"
-      ],
-      "rules": [
-        "13.11"
-      ],
-      "why": "Faking a pass or staying put keeps it where it stopped."
-    },
-    {
-      "id": "turnover-attacking-endzone",
-      "level": "hard",
-      "draft": true,
-      "prompt": "Your team’s pass is dropped in the end zone you are attacking. The other team now has it. Where do they put it into play?",
-      "answer": "Where it stopped, or at the nearest point on their goal line — their choice",
-      "wrong": [
-        "At the brick mark",
-        "Only where it stopped",
-        "Only on the goal line"
-      ],
-      "rules": [
-        "13.11"
-      ],
-      "why": "For them it is now their defending end zone."
-    },
-    {
-      "id": "intercept-handoff",
-      "level": "hard",
-      "draft": true,
-      "prompt": "A defender intercepts the disc and hands it to a team-mate to throw. Is that allowed?",
-      "answer": "No: the player who intercepts must keep possession",
-      "wrong": [
-        "Yes: any player may pick up after a turnover",
-        "Yes, if they do it within ten seconds",
-        "Only if the marker agrees"
-      ],
-      "rules": [
-        "13.5"
-      ]
-    },
-    {
-      "id": "handover",
-      "level": "hard",
-      "draft": true,
-      "prompt": "The thrower hands the disc to a team-mate without ever letting go of it. What happens?",
-      "answer": "Turnover: a handover",
-      "wrong": [
-        "Play on",
-        "A travel infraction",
-        "The marker restarts the count at one"
-      ],
-      "rules": [
-        "13.2"
-      ]
-    },
-    {
-      "id": "self-catch",
-      "level": "hard",
-      "draft": true,
-      "prompt": "The thrower throws, and catches their own pass before anyone else touches it. What happens?",
-      "answer": "Turnover: a self-catch",
-      "wrong": [
-        "Play on",
-        "A travel infraction",
-        "The pass is taken again"
-      ],
-      "rules": [
-        "13.2"
-      ]
-    },
-    {
-      "id": "pick-in-the-air",
-      "level": "hard",
-      "draft": true,
-      "prompt": "A defender calls “Pick” while the pass is in the air, and the pass is completed. What happens?",
-      "answer": "Play stops once the receiver has it; if the defence think it affected the play, the disc goes back to the thrower",
-      "wrong": [
-        "The completion stands, always",
-        "Turnover",
-        "The point is replayed"
-      ],
-      "rules": [
-        "16.2",
-        "18.3"
-      ],
-      "why": "Play continues until possession is established."
-    },
-    {
-      "id": "pick-count",
-      "level": "hard",
-      "draft": true,
-      "prompt": "Play stops for an accepted pick. Where does the stall count restart?",
-      "answer": "At most six",
-      "wrong": [
-        "At one",
-        "At most nine",
-        "At eight"
-      ],
-      "rules": [
-        "9.5"
-      ],
-      "why": "After a pick, as after most calls, the count restarts at maximum six."
-    },
-    {
-      "id": "travel-play-on",
-      "level": "hard",
-      "draft": true,
-      "prompt": "A defender calls “Travel” on the thrower. Does play stop?",
-      "answer": "No: the thrower re-establishes the correct pivot point, and the count pauses until they do",
-      "wrong": [
-        "Yes: play restarts with a check",
-        "Yes: it is a turnover",
-        "No, and the count carries on as normal"
-      ],
-      "rules": [
-        "18.2"
-      ]
-    },
-    {
-      "id": "travel-then-completed",
-      "level": "hard",
-      "draft": true,
-      "prompt": "After a travel is called, the thrower completes a pass before correcting their pivot. What can the defence do?",
-      "answer": "Call a travel violation: the disc goes back to the thrower",
-      "wrong": [
-        "Nothing: the completion stands",
-        "Take the disc: it is a turnover",
-        "Have the point replayed"
-      ],
-      "rules": [
-        "18.2"
-      ]
-    },
-    {
-      "id": "fast-count-incomplete",
-      "level": "hard",
-      "draft": true,
-      "prompt": "The thrower calls “Fast count”, then throws, and the pass is incomplete. What happens?",
-      "answer": "The turnover stands",
-      "wrong": [
-        "The disc goes back to the thrower",
-        "The count restarts at one",
-        "The point is replayed"
-      ],
-      "rules": [
-        "18.1"
-      ],
-      "why": "A marking infraction has no consequence once the thrower throws."
-    },
-    {
-      "id": "offsetting-fouls",
-      "level": "hard",
-      "draft": true,
-      "prompt": "An offensive and a defensive player both call fouls on the same play, and both are accepted. What happens?",
-      "answer": "Offsetting fouls: the disc goes back to the last non-disputed thrower",
-      "wrong": [
-        "The offence keeps the disc where it is",
-        "The defence take it",
-        "The later call wins"
-      ],
-      "rules": [
-        "17.9"
-      ]
+      "why": "You may slow down to play the disc; the player behind must avoid your expected path."
     },
     {
       "id": "both-to-one-spot",
@@ -765,11 +1119,28 @@
       ],
       "rules": [
         "17.9"
-      ]
+      ],
+      "why": "Neither player had the spot first, so both fouled, and the disc goes back to the thrower."
+    },
+    {
+      "id": "offsetting-fouls",
+      "level": "medium",
+      "draft": true,
+      "prompt": "An offensive and a defensive player both call fouls on the same play, and both are accepted. What happens?",
+      "answer": "Offsetting fouls: the disc goes back to the last non-disputed thrower",
+      "wrong": [
+        "The offence keeps the disc where it is",
+        "The defence take it",
+        "The later call wins"
+      ],
+      "rules": [
+        "17.9"
+      ],
+      "why": "Two accepted fouls cancel out, so the disc goes back to the thrower."
     },
     {
       "id": "indirect-foul",
-      "level": "hard",
+      "level": "medium",
       "draft": true,
       "prompt": "A defender bumps a cutter away from where the disc is going. The foul is accepted. What happens?",
       "answer": "The fouled player may make up the position they lost",
@@ -781,26 +1152,27 @@
       "rules": [
         "17.8"
       ],
-      "why": "An indirect foul does not touch the play on the disc."
+      "why": "The contact was away from the disc, so the cutter only gets back the ground they lost."
     },
     {
       "id": "dangerous-no-contact",
-      "level": "hard",
+      "level": "easy",
       "draft": true,
       "prompt": "A player lays out recklessly into a crowd, but avoids touching anyone. Can a foul be called?",
       "answer": "Yes: dangerous play is a foul whether or not there is contact",
       "wrong": [
         "No: there was no contact",
         "Only if someone is hurt",
-        "Only the captains can call it"
+        "No: it can only be raised as a Spirit issue"
       ],
       "rules": [
         "17.1"
-      ]
+      ],
+      "why": "Nobody has to get hurt, or even touched, for dangerous play to be a foul."
     },
     {
       "id": "follow-through",
-      "level": "hard",
+      "level": "medium",
       "draft": true,
       "prompt": "The thrower’s hand hits the marker during the follow-through, after the disc is gone. Is it a foul?",
       "answer": "No: contact in the follow-through is not enough for a foul, though it should be avoided",
@@ -811,7 +1183,188 @@
       ],
       "rules": [
         "17.7"
-      ]
+      ],
+      "why": "Once the disc is gone, follow-through contact isn’t a foul, but both players should avoid it."
+    },
+    {
+      "id": "contact-call",
+      "level": "hard",
+      "draft": true,
+      "prompt": "Before you start to throw, the marker bumps you hard enough to knock you off balance. You want to keep playing. What can you call?",
+      "answer": "“Contact”: play goes on, and the count restarts at one",
+      "wrong": [
+        "Nothing: only a foul call is allowed",
+        "“Disc space”: the count drops by two",
+        "“Foul”, and play goes on"
+      ],
+      "rules": [
+        "17.6"
+      ],
+      "why": "A contact call keeps play going and resets the count; a foul call stops play."
+    },
+    {
+      "id": "foul-on-thrower-caught",
+      "level": "medium",
+      "draft": true,
+      "prompt": "The thrower is fouled during the throw and calls “Foul”, but the pass is caught by a team-mate. What happens?",
+      "answer": "The catch stands; the thrower can call “Play on” to keep going",
+      "wrong": [
+        "Play stops and the disc goes back to the thrower",
+        "Turnover: play stopped at the call",
+        "Offsetting fouls: the disc goes back to the thrower"
+      ],
+      "rules": [
+        "16.2"
+      ],
+      "why": "When the team that called a foul gets the disc anyway, the play stands."
+    },
+    {
+      "id": "pushed-by-teammate",
+      "level": "hard",
+      "draft": true,
+      "prompt": "Your team-mate crashes into a defender, who is knocked into you. Can you call a foul on that defender?",
+      "answer": "No: the defender didn’t start the contact",
+      "wrong": [
+        "Yes: the defender ran into you",
+        "Yes: it is offsetting fouls",
+        "Only if you were going for the disc"
+      ],
+      "rules": [
+        "17.2",
+        "12.7"
+      ],
+      "why": "A foul is on whoever started the contact, and here that was your own team-mate."
+    },
+    {
+      "id": "travel-play-on",
+      "level": "medium",
+      "draft": true,
+      "prompt": "A defender calls “Travel” on the thrower. Does play stop?",
+      "answer": "No: the thrower re-establishes the correct pivot point, and the count pauses until they do",
+      "wrong": [
+        "Yes: play restarts with a check",
+        "Yes: it is a turnover",
+        "No, and the count carries on as normal"
+      ],
+      "rules": [
+        "18.2"
+      ],
+      "why": "A travel is put right on the move: no stoppage, no check."
+    },
+    {
+      "id": "travel-then-completed",
+      "level": "hard",
+      "draft": true,
+      "prompt": "After a travel is called, the thrower completes a pass before correcting their pivot. What can the defence do?",
+      "answer": "Call a travel violation: the disc goes back to the thrower",
+      "wrong": [
+        "Nothing: the completion stands",
+        "Take the disc: it is a turnover",
+        "Make the receiver walk back to the correct spot"
+      ],
+      "rules": [
+        "18.2"
+      ],
+      "why": "A thrower can’t gain from a travel: a pass completed before fixing it comes back."
+    },
+    {
+      "id": "run-through-throw",
+      "level": "medium",
+      "draft": true,
+      "prompt": "You catch the disc at full sprint and throw it on your second step, without slowing down or turning. Is that a travel?",
+      "answer": "No: you may throw within two steps of the catch, if you don’t speed up or turn",
+      "wrong": [
+        "Yes: you must slow down and set a pivot first",
+        "No: you may take up to three steps",
+        "Yes, unless you caught it in the air"
+      ],
+      "rules": [
+        "18.2"
+      ],
+      "why": "On the run you may throw within two ground contacts of the catch, as long as you keep your speed and line."
+    },
+    {
+      "id": "run-up-throw",
+      "level": "medium",
+      "draft": true,
+      "prompt": "After the other team throws it out of bounds, you jog the disc to the sideline spot and start winding up as your foot lands there. Is that allowed?",
+      "answer": "No: you must set a pivot before the wind-up starts",
+      "wrong": [
+        "Yes: you may throw within two steps",
+        "Yes, if the marker isn’t there yet",
+        "Yes: no check is needed after a turnover"
+      ],
+      "rules": [
+        "18.2",
+        "13.8"
+      ],
+      "why": "Whenever you carry the disc to a spot, set your pivot there before any wind-up."
+    },
+    {
+      "id": "pivot-on-knee",
+      "level": "medium",
+      "draft": true,
+      "prompt": "You catch the disc in a dive and end up on your knees. Can you pivot on your knee?",
+      "answer": "Yes: when you aren’t standing, any part of your body can be the pivot",
+      "wrong": [
+        "No: only a foot can be a pivot",
+        "No: you must stand up first",
+        "Yes, but you can’t stand up afterwards"
+      ],
+      "rules": [
+        "18.2"
+      ],
+      "why": "On the ground any body part can be the pivot; you may stand up, as long as it is on the same spot."
+    },
+    {
+      "id": "tip-to-self",
+      "level": "hard",
+      "draft": true,
+      "prompt": "Running toward the end zone, a receiver deliberately tips the disc ahead of themselves and catches it inside the end zone. What happens?",
+      "answer": "No goal: tipping the disc forward to yourself is a travel",
+      "wrong": [
+        "Goal: they caught it in the end zone",
+        "Turnover: they caught their own pass",
+        "Goal, as long as no defender touched it"
+      ],
+      "rules": [
+        "18.2"
+      ],
+      "why": "Fumbling on purpose to carry the disc forward is a travel; tipping it to a team-mate is fine."
+    },
+    {
+      "id": "pick-in-the-air",
+      "level": "hard",
+      "draft": true,
+      "prompt": "A defender calls “Pick” while the pass is in the air, and the pass is completed. What happens?",
+      "answer": "Play stops once the receiver has it; if the defence think it affected the play, the disc goes back to the thrower",
+      "wrong": [
+        "The completion stands, always",
+        "Turnover",
+        "Play stops at once, wherever the disc is"
+      ],
+      "rules": [
+        "16.2",
+        "18.3"
+      ],
+      "why": "Play goes on until someone has the disc; the defence then say whether the pick changed the play."
+    },
+    {
+      "id": "pick-count",
+      "level": "medium",
+      "draft": true,
+      "prompt": "A defender calls “Pick” at “Stalling three”, and play stops. Where does the stall count restart?",
+      "answer": "At “Stalling four”",
+      "wrong": [
+        "At “Stalling six”",
+        "At “Stalling one”",
+        "At “Stalling three”"
+      ],
+      "rules": [
+        "9.5",
+        "9.6"
+      ],
+      "why": "After a pick the count restarts one on from the last number said, but never above six."
     },
     {
       "id": "misheard-call",
@@ -821,46 +1374,132 @@
       "answer": "The play stands",
       "wrong": [
         "The disc goes back to the thrower",
-        "The point is replayed",
-        "Turnover"
+        "Turnover",
+        "The captains decide"
       ],
       "rules": [
         "15.9"
-      ]
+      ],
+      "why": "Stopping play by mistake can’t take the disc from the other team."
     },
     {
       "id": "retracted",
       "level": "hard",
       "draft": true,
-      "prompt": "A player calls a foul, then realises they were wrong and calls “Retracted”. What happens?",
-      "answer": "Play resumes as if the caller had committed the breach",
+      "prompt": "At “Stalling five”, the marker calls a foul on the thrower, then realises they were wrong and calls “Retracted”. Where does the count restart?",
+      "answer": "At “Stalling one”",
       "wrong": [
-        "Play resumes as if no call was made",
-        "The disc goes back to the thrower",
-        "The point is replayed"
+        "At “Stalling five”: as if no call was made",
+        "At “Stalling six”",
+        "At “Stalling nine”"
       ],
       "rules": [
-        "15.11"
-      ]
+        "15.11",
+        "9.5"
+      ],
+      "why": "Taking back a call counts as a breach by the caller, and a breach by the defence resets the count to one."
     },
     {
       "id": "did-not-affect-goal",
-      "level": "hard",
+      "level": "easy",
       "draft": true,
       "prompt": "A violation was called, but both teams agree it did not affect the play, which ended in a goal. What happens?",
       "answer": "The goal stands",
       "wrong": [
         "The disc goes back to the thrower",
-        "The point is replayed",
-        "The goal is taken off"
+        "The goal is taken off",
+        "The goal stands only if the defence broke the rule"
       ],
       "rules": [
         "16.3"
-      ]
+      ],
+      "why": "If both teams agree a call made no difference, what happened stands."
+    },
+    {
+      "id": "teammate-wrong-call",
+      "level": "easy",
+      "draft": true,
+      "prompt": "From across the field you clearly see your team-mate’s foul call was wrong. What should you do?",
+      "answer": "Tell your team-mate what you saw",
+      "wrong": [
+        "Nothing: only the players involved may speak",
+        "Call a foul of your own to even it out",
+        "Ask the other team’s captain to overrule it"
+      ],
+      "rules": [
+        "1.10"
+      ],
+      "why": "Calls belong to the players involved, but a team-mate who saw it should speak up."
+    },
+    {
+      "id": "no-retaliation",
+      "level": "easy",
+      "draft": true,
+      "prompt": "Earlier, an opponent made a foul call you thought was soft. Now there is light contact on you that changes nothing. Should you call a foul?",
+      "answer": "No: never call to get even, and contact that changes nothing isn’t worth a call",
+      "wrong": [
+        "Yes: it evens things up",
+        "Yes: any contact is a foul",
+        "Only if your captain agrees"
+      ],
+      "rules": [
+        "1.6",
+        "1.3"
+      ],
+      "why": "Calls made in return for an opponent’s are a clear breach of Spirit."
+    },
+    {
+      "id": "novice-breach",
+      "level": "easy",
+      "draft": true,
+      "prompt": "A new player on the other team travels again and again; they don’t know the rule. What should you do as an experienced player?",
+      "answer": "Explain the rule to them",
+      "wrong": [
+        "Call travel every time until they learn",
+        "Ask their captain to take them off",
+        "Let it go: beginners aren’t held to the rules"
+      ],
+      "rules": [
+        "1.8"
+      ],
+      "why": "When a novice doesn’t know a rule, experienced players help explain it."
+    },
+    {
+      "id": "sideline-view",
+      "level": "medium",
+      "draft": true,
+      "prompt": "During a dispute over a catch near the line, someone on the sideline shouts “That was out!”. Does that decide it?",
+      "answer": "No: the players make the call, though they may ask the sideline what it saw",
+      "wrong": [
+        "Yes: the sideline had the best view",
+        "Yes, if the shout came from the other team’s sideline",
+        "Only if both sidelines agree"
+      ],
+      "rules": [
+        "1.10",
+        "1.11"
+      ],
+      "why": "Only players and captains make and settle calls; others help only when asked."
+    },
+    {
+      "id": "wrong-word",
+      "level": "easy",
+      "draft": true,
+      "prompt": "You are fouled going for a catch and, as a new player, shout “Stop!” instead of “Foul”. What happens?",
+      "answer": "It is treated as a foul call",
+      "wrong": [
+        "Nothing: it isn’t a call, so play goes on",
+        "A violation for using the wrong word",
+        "Turnover"
+      ],
+      "rules": [
+        "8.1"
+      ],
+      "why": "What matters is that you saw a breach; the right word can be learned later."
     },
     {
       "id": "injury-own",
-      "level": "hard",
+      "level": "medium",
       "draft": true,
       "prompt": "A player is hurt with nobody else involved, and stops play. What must they do?",
       "answer": "Be substituted, or charge their own team a time-out",
@@ -871,7 +1510,8 @@
       ],
       "rules": [
         "19.1"
-      ]
+      ],
+      "why": "An injury nobody caused costs a substitution or a time-out."
     },
     {
       "id": "injury-disc-in-air",
@@ -881,43 +1521,110 @@
       "answer": "The completion stands, and play restarts there after the stoppage",
       "wrong": [
         "The disc goes back to the thrower",
-        "The point is replayed",
+        "The pass doesn’t count: play stopped at the call",
         "Turnover"
       ],
       "rules": [
         "19.1"
-      ]
+      ],
+      "why": "A pass in the air plays out; with no foul behind the injury, the result stands."
+    },
+    {
+      "id": "bleeding",
+      "level": "easy",
+      "draft": true,
+      "prompt": "Mid-point, you notice your team-mate’s knee is bleeding. What should you do?",
+      "answer": "Stop play at once",
+      "wrong": [
+        "Wait until the point ends",
+        "Tell them to call a time-out",
+        "Nothing: only the bleeding player may stop play"
+      ],
+      "rules": [
+        "19.2"
+      ],
+      "why": "Anyone who sees a bleeding wound stops play; the player then has 70 seconds to cover it."
     },
     {
       "id": "defender-timeout",
-      "level": "hard",
+      "level": "easy",
       "draft": true,
       "prompt": "In the middle of a point, a defender forms a “T” and calls time-out. Is that allowed?",
       "answer": "No: after the pull, only a thrower holding the disc can call a time-out",
       "wrong": [
         "Yes, once per half",
         "Yes, if the disc is on the ground",
-        "Only the captain can"
+        "Yes, if their team has time-outs left"
       ],
       "rules": [
         "20.3"
-      ]
+      ],
+      "why": "Once the pull is up, only the thrower holding the disc can call time-out."
     },
     {
-      "id": "contested-goal",
+      "id": "timeout-none-left",
       "level": "hard",
       "draft": true,
-      "prompt": "A receiver calls “Goal”, the defence contests, and the players cannot agree what happened. What happens?",
-      "answer": "The disc goes back to the last non-disputed thrower",
+      "prompt": "The marker has just said “Stalling three” when you, the thrower, form a “T” for a time-out. Your team has none left. What happens?",
+      "answer": "Play stops, then restarts with a check at “Stalling six”",
       "wrong": [
-        "The goal stands",
-        "The receiver keeps it on the goal line",
-        "The point is replayed"
+        "Nothing: the call is ignored and play goes on",
+        "Turnover",
+        "Play stops, then restarts with a check at “Stalling four”"
       ],
       "rules": [
-        "1.12",
-        "14.2"
-      ]
+        "20.4",
+        "9.6"
+      ],
+      "why": "A time-out you don’t have stops play and costs two seconds on the count."
+    },
+    {
+      "id": "shoe-off",
+      "level": "medium",
+      "draft": true,
+      "prompt": "Your shoe comes off as you cut, in the middle of a point. Can you stop play to put it back on?",
+      "answer": "No: you may fix it during a stoppage, but not stop play for it",
+      "wrong": [
+        "Yes: call “Equipment”",
+        "Yes, if you have the disc",
+        "Yes, by calling a technical"
+      ],
+      "rules": [
+        "10.3"
+      ],
+      "why": "Equipment can briefly lengthen a stoppage, but never stop live play."
+    },
+    {
+      "id": "cracked-disc",
+      "level": "medium",
+      "draft": true,
+      "prompt": "You have the disc, and you see it is badly cracked. What can you do?",
+      "answer": "Call a technical stoppage and swap it for another disc",
+      "wrong": [
+        "Nothing until the point ends",
+        "Swap it, but only by calling a time-out",
+        "Swap it without stopping play"
+      ],
+      "rules": [
+        "19.2"
+      ],
+      "why": "A cracked, torn or badly warped disc may be swapped with a technical; a wet or dirty one may not."
+    },
+    {
+      "id": "jewellery",
+      "level": "easy",
+      "draft": true,
+      "prompt": "A player arrives wearing a metal watch and a bracelet. Can they play in them?",
+      "answer": "No: nothing worn may be likely to hurt anyone",
+      "wrong": [
+        "Yes, if they are tight",
+        "Yes, if the other team agrees",
+        "Yes: only studs are checked"
+      ],
+      "rules": [
+        "3.4"
+      ],
+      "why": "Players may not wear anything that could reasonably hurt them or another player."
     }
   ]
 }
