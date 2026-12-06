@@ -1,6 +1,9 @@
 {
-  "version": "2026.11.29",
+  "version": "2026.12.06",
   "creators": {
+    "Advanced Ultimate Coaching": {
+      "avatar": "https://yt3.ggpht.com/UKtPzmWacUkMpENk5ZZVfSVoGLwal5TUek6NB0wl0wcU6IQeG5B1FvBV6DaOB2RErzcFTSHZ=s240-c-k-c0x00ffffff-no-rj"
+    },
     "Brian Nevison": {
       "avatar": "https://yt3.ggpht.com/94uH3ZB9jYxhdNO4WFrUIeYupKwZ5Buap0z0RqZF0l4bRsexgIuYl-IJwDJDcCID1ccVMSM_=s240-c-k-c0x00ffffff-no-rj"
     },
@@ -9,6 +12,9 @@
     },
     "Hive Ultimate": {
       "avatar": "https://yt3.ggpht.com/GL6FVA_JYcJ8IQqSeyED1gpC4F6s-JTkMqDPEngnmbQsImWdRwM62Yew16KObxC8FbC1fFHjXA=s240-c-k-c0x00ffffff-no-rj"
+    },
+    "India Ultimate": {
+      "avatar": "https://yt3.ggpht.com/tJRulxOzIy54B12A9Y12JiTGCI-5eNQy7epy8ol8URqso0heq1vhc6nMcbLENlWrlO2A7u7GcQ=s240-c-k-c0x00ffffff-no-rj"
     },
     "Kurt Gibson": {
       "avatar": "https://yt3.ggpht.com/FMpZ0-H73cKkrp78xRaVf_0kwYCALu5s_Aeyja6wl8LtGEAN9MfLD9twCZMactbMiFPOqbxu=s240-c-k-c0x00ffffff-no-rj"
@@ -45,6 +51,90 @@
     }
   },
   "videos": [
+    {
+      "id": "field-1-national-open-championship-no-stack-ultimate-vs-disc",
+      "title": "Field 1 | National Open Championship | NO STACK ULTIMATE vs DISCRESPECT",
+      "embedURL": "https://www.youtube.com/watch?v=CPCSzzdhjLo",
+      "platform": "youtube",
+      "category": "strategy",
+      "durationSeconds": 2641,
+      "dateAdded": "2026-12-06",
+      "creator": "India Ultimate"
+    },
+    {
+      "id": "move-better-in-ultimate-frisbee-with-these-exercises",
+      "title": "move better in ultimate frisbee with these exercises",
+      "embedURL": "https://www.youtube.com/watch?v=bnPrTM-G67s",
+      "platform": "youtube",
+      "category": "strategy",
+      "durationSeconds": 24,
+      "dateAdded": "2026-12-06",
+      "creator": "Eric Deng"
+    },
+    {
+      "id": "the-force-is-broken",
+      "title": "The Force Is Broken",
+      "embedURL": "https://www.youtube.com/watch?v=LI1dZKKOyjU",
+      "platform": "youtube",
+      "category": "strategy",
+      "durationSeconds": 545,
+      "dateAdded": "2026-12-06",
+      "description": "Excel Ultimate got an upgrade!!",
+      "creator": "Rowan McDonnell"
+    },
+    {
+      "id": "big-toe-dorsiflexion-isometric-set-up",
+      "title": "Big Toe Dorsiflexion Isometric Set-Up",
+      "embedURL": "https://www.youtube.com/watch?v=tD8Dv4XGF9A",
+      "platform": "youtube",
+      "category": "strategy",
+      "durationSeconds": 133,
+      "dateAdded": "2026-12-06",
+      "description": "✅ Training Programs for Ultimate Frisbee:",
+      "creator": "Brian Nevison"
+    },
+    {
+      "id": "i-ve-been-missing-this-throw-and-didn-t-even-know-it-ultimat",
+      "title": "I've been missing this throw, and didn't even know it | Ultimate Frisbee Coaching",
+      "embedURL": "https://www.youtube.com/watch?v=aYFLH_sFqw4",
+      "platform": "youtube",
+      "category": "strategy",
+      "durationSeconds": 211,
+      "dateAdded": "2026-12-06",
+      "description": "For more topics and short form contents, head over to Instagram!",
+      "creator": "Advanced Ultimate Coaching"
+    },
+    {
+      "id": "if-you-want-to-get-good-at-ultimate-frisbee-watch-john-rando",
+      "title": "If you want to get good at Ultimate Frisbee watch John Randolph",
+      "embedURL": "https://www.youtube.com/watch?v=-HzSbad6l0M",
+      "platform": "youtube",
+      "category": "strategy",
+      "durationSeconds": 65,
+      "dateAdded": "2026-12-06",
+      "creator": "Kurt Gibson"
+    },
+    {
+      "id": "ultimate-pain-to-performance-program",
+      "title": "Ultimate Pain to Performance Program",
+      "embedURL": "https://www.youtube.com/watch?v=p4qmXWjTExY",
+      "platform": "youtube",
+      "category": "strategy",
+      "durationSeconds": 116,
+      "dateAdded": "2026-12-06",
+      "description": "Apply to join the Pain to Performance Program:",
+      "creator": "Brian Nevison"
+    },
+    {
+      "id": "improve-your-acceleration-for-ultimate-frisbee",
+      "title": "Improve Your Acceleration for Ultimate Frisbee",
+      "embedURL": "https://www.youtube.com/watch?v=tXa439_MqCs",
+      "platform": "youtube",
+      "category": "strategy",
+      "durationSeconds": 30,
+      "dateAdded": "2026-12-06",
+      "creator": "Eric Deng"
+    },
     {
       "id": "ultimate-frisbee-agility-drill-tight-curve-sprint",
       "title": "Ultimate Frisbee Agility Drill: Tight Curve Sprint",
