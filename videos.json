@@ -1,5 +1,5 @@
 {
-  "version": "2026.12.06",
+  "version": "2026.12.09",
   "creators": {
     "Advanced Ultimate Coaching": {
       "avatar": "https://yt3.ggpht.com/UKtPzmWacUkMpENk5ZZVfSVoGLwal5TUek6NB0wl0wcU6IQeG5B1FvBV6DaOB2RErzcFTSHZ=s240-c-k-c0x00ffffff-no-rj"
@@ -51,6 +51,17 @@
     }
   },
   "videos": [
+    {
+      "id": "full-highlights-carolina-vs-minnesota-pro-ultimate-frisbee-n",
+      "title": "Full Highlights | Carolina vs Minnesota | Pro Ultimate Frisbee + NFL Halftime Exhibition",
+      "embedURL": "https://www.youtube.com/watch?v=ktrHbOznHlE",
+      "platform": "youtube",
+      "category": "highlight",
+      "durationSeconds": 518,
+      "dateAdded": "2026-12-09",
+      "description": "The Carolina Flyers and Minnesota Wind Chill played in a halftime exhibition at US Bank Stadium in front of the Minnesota Vikings home crowd on December 6,…",
+      "creator": "UFA"
+    },
     {
       "id": "field-1-national-open-championship-no-stack-ultimate-vs-disc",
       "title": "Field 1 | National Open Championship | NO STACK ULTIMATE vs DISCRESPECT",
