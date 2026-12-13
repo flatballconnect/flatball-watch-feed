@@ -1,5 +1,5 @@
 {
-  "version": "2026.12.11",
+  "version": "2026.12.13",
   "creators": {
     "Advanced Ultimate Coaching": {
       "avatar": "https://yt3.ggpht.com/UKtPzmWacUkMpENk5ZZVfSVoGLwal5TUek6NB0wl0wcU6IQeG5B1FvBV6DaOB2RErzcFTSHZ=s240-c-k-c0x00ffffff-no-rj"
@@ -51,6 +51,50 @@
     }
   },
   "videos": [
+    {
+      "id": "lateral-pivots-for-ultimate-frisbee",
+      "title": "Lateral Pivots for Ultimate Frisbee",
+      "embedURL": "https://www.youtube.com/watch?v=0f7F6f-2dO4",
+      "platform": "youtube",
+      "category": "strategy",
+      "durationSeconds": 37,
+      "dateAdded": "2026-12-13",
+      "description": "✅ Training Programs for Ultimate Frisbee:",
+      "creator": "Brian Nevison"
+    },
+    {
+      "id": "ultimate-frisbee-warmups-how-to-prioritize-and-adjust",
+      "title": "Ultimate Frisbee Warmups: How to Prioritize and Adjust",
+      "embedURL": "https://www.youtube.com/watch?v=HnFqzYheU4Y",
+      "platform": "youtube",
+      "category": "strategy",
+      "durationSeconds": 1288,
+      "dateAdded": "2026-12-13",
+      "description": "Try This Ultimate Warm-Up Routine:",
+      "creator": "Brian Nevison"
+    },
+    {
+      "id": "not-legal-part-3",
+      "title": "Not LEGAL... Part 3...",
+      "embedURL": "https://www.youtube.com/watch?v=R2_lvdgVdmY",
+      "platform": "youtube",
+      "category": "strategy",
+      "durationSeconds": 296,
+      "dateAdded": "2026-12-13",
+      "description": "I break down a clip from the WUCC 2026 Gold Medal Match in the Open division, Revolver vs PoNY.",
+      "creator": "Kurt Gibson"
+    },
+    {
+      "id": "pro-tip-on-catching-a-frisbee",
+      "title": "PRO TIP on Catching a Frisbee",
+      "embedURL": "https://www.youtube.com/watch?v=lJDt4GH248g",
+      "platform": "youtube",
+      "category": "strategy",
+      "durationSeconds": 55,
+      "dateAdded": "2026-12-13",
+      "description": "Pro tip on how to pancake a frisbee",
+      "creator": "Kurt Gibson"
+    },
     {
       "id": "top-20-layouts-wfdf-2026-world-junior-ultimate-championships",
       "title": "TOP 20 LAYOUTS | WFDF 2026 World Junior Ultimate Championships",
