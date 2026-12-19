@@ -1,5 +1,5 @@
 {
-  "version": "2026.12.13",
+  "version": "2026.12.19",
   "creators": {
     "Advanced Ultimate Coaching": {
       "avatar": "https://yt3.ggpht.com/UKtPzmWacUkMpENk5ZZVfSVoGLwal5TUek6NB0wl0wcU6IQeG5B1FvBV6DaOB2RErzcFTSHZ=s240-c-k-c0x00ffffff-no-rj"
@@ -51,6 +51,17 @@
     }
   },
   "videos": [
+    {
+      "id": "indy-s-new-mvp-elliott-hawkins-2026-season-highlights",
+      "title": "Indy's New MVP! Elliott Hawkins 2026 Season Highlights",
+      "embedURL": "https://www.youtube.com/watch?v=ETpm1M8-B4Y",
+      "platform": "youtube",
+      "category": "highlight",
+      "durationSeconds": 1165,
+      "dateAdded": "2026-12-19",
+      "description": "Elliot Hawkins had a monster return to the Indianapolis AlleyCats in 2026.",
+      "creator": "UFA"
+    },
     {
       "id": "lateral-pivots-for-ultimate-frisbee",
       "title": "Lateral Pivots for Ultimate Frisbee",
