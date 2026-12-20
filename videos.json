@@ -1,5 +1,5 @@
 {
-  "version": "2026.12.19",
+  "version": "2026.12.20",
   "creators": {
     "Advanced Ultimate Coaching": {
       "avatar": "https://yt3.ggpht.com/UKtPzmWacUkMpENk5ZZVfSVoGLwal5TUek6NB0wl0wcU6IQeG5B1FvBV6DaOB2RErzcFTSHZ=s240-c-k-c0x00ffffff-no-rj"
@@ -23,6 +23,9 @@
       "avatar": "https://yt3.ggpht.com/iuV6Nhrb305n3MMc9anQc-k9LpW2bigXqeMnyrMPOK0uAVWmsZUhkijzy1ZNsFJY81XuVzhDXA=s240-c-k-c0x00ffffff-no-rj"
     },
     "Rowan McDonnell": {
+      "avatar": "https://yt3.ggpht.com/YGHF-u3GRt-mWiYCt0oMIYuyuTYjF754zI8Bb6ZPcoP9VFjWTnp6mx98BbrV-F5tDzXHF_B4fJ4=s240-c-k-c0x00ffffff-no-rj"
+    },
+    "Rowan McDonnell - Ultimate Coach": {
       "avatar": "https://yt3.ggpht.com/YGHF-u3GRt-mWiYCt0oMIYuyuTYjF754zI8Bb6ZPcoP9VFjWTnp6mx98BbrV-F5tDzXHF_B4fJ4=s240-c-k-c0x00ffffff-no-rj"
     },
     "TOBU Fitness": {
@@ -51,6 +54,60 @@
     }
   },
   "videos": [
+    {
+      "id": "jumping-at-different-speeds-for-ultimate",
+      "title": "Jumping at Different Speeds for Ultimate",
+      "embedURL": "https://www.youtube.com/watch?v=gG-oP5EV7iU",
+      "platform": "youtube",
+      "category": "strategy",
+      "durationSeconds": 145,
+      "dateAdded": "2026-12-20",
+      "description": "✅ Training Programs for Ultimate Frisbee:",
+      "creator": "Brian Nevison"
+    },
+    {
+      "id": "try-this-zone-tip-asap-ft-delrico-johnson",
+      "title": "TRY THIS ZONE TIP ASAP ft. Delrico Johnson",
+      "embedURL": "https://www.youtube.com/watch?v=WDSH-dm-mIY",
+      "platform": "youtube",
+      "category": "strategy",
+      "durationSeconds": 628,
+      "dateAdded": "2026-12-20",
+      "description": "Team USA and mid-atlantic legend Delrico 'Rico' Johnson explains how to strutcure your zone offense.",
+      "creator": "Rowan McDonnell - Ultimate Coach"
+    },
+    {
+      "id": "why-you-should-feel-tired-during-an-ultimate-warm-up",
+      "title": "Why you should feel tired during an Ultimate warm-up",
+      "embedURL": "https://www.youtube.com/watch?v=fjEVv9Ktfv4",
+      "platform": "youtube",
+      "category": "strategy",
+      "durationSeconds": 49,
+      "dateAdded": "2026-12-20",
+      "description": "✅ Training Programs for Ultimate Frisbee:",
+      "creator": "Brian Nevison"
+    },
+    {
+      "id": "how-to-set-up-your-cuts-to-get-open-in-ultimate-frisbee",
+      "title": "how to set up your cuts to get open in ultimate frisbee",
+      "embedURL": "https://www.youtube.com/watch?v=IvHvhtAR09E",
+      "platform": "youtube",
+      "category": "strategy",
+      "durationSeconds": 77,
+      "dateAdded": "2026-12-20",
+      "creator": "Eric Deng"
+    },
+    {
+      "id": "5-star-players-who-could-dominate-the-college-season",
+      "title": "5 Star Players Who Could Dominate the College Season",
+      "embedURL": "https://www.youtube.com/watch?v=md-VdLJ3UQU",
+      "platform": "youtube",
+      "category": "strategy",
+      "durationSeconds": 190,
+      "dateAdded": "2026-12-20",
+      "description": "On this 5th day of College Ultimate, we’re shining on spotlight on five returning 2026 All-Americans!",
+      "creator": "Ultiworld"
+    },
     {
       "id": "indy-s-new-mvp-elliott-hawkins-2026-season-highlights",
       "title": "Indy's New MVP! Elliott Hawkins 2026 Season Highlights",
