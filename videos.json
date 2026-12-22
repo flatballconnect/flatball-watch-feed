@@ -1,5 +1,5 @@
 {
-  "version": "2026.12.20",
+  "version": "2026.12.22",
   "creators": {
     "Advanced Ultimate Coaching": {
       "avatar": "https://yt3.ggpht.com/UKtPzmWacUkMpENk5ZZVfSVoGLwal5TUek6NB0wl0wcU6IQeG5B1FvBV6DaOB2RErzcFTSHZ=s240-c-k-c0x00ffffff-no-rj"
@@ -54,6 +54,28 @@
     }
   },
   "videos": [
+    {
+      "id": "he-can-throw-it-anywhere-alex-atkins-2026-season-highlights",
+      "title": "He Can Throw It Anywhere! Alex Atkins 2026 Season Highlights",
+      "embedURL": "https://www.youtube.com/watch?v=50wjY9-fsGs",
+      "platform": "youtube",
+      "category": "highlight",
+      "durationSeconds": 1189,
+      "dateAdded": "2026-12-22",
+      "description": "Alex Atkins lived up to the hype and had one of the best throwing seasons in league history in his first year with the New York Empire",
+      "creator": "UFA"
+    },
+    {
+      "id": "can-t-slow-him-down-daan-de-marr-e-2026-season-highlights",
+      "title": "Can't Slow Him Down! Daan De Marrée 2026 season highlights",
+      "embedURL": "https://www.youtube.com/watch?v=Fm3C5To8OKc",
+      "platform": "youtube",
+      "category": "highlight",
+      "durationSeconds": 678,
+      "dateAdded": "2026-12-22",
+      "description": "Daan De Marrée showed why he's considered one of the best players in the world in his first season with the New York Empire",
+      "creator": "UFA"
+    },
     {
       "id": "jumping-at-different-speeds-for-ultimate",
       "title": "Jumping at Different Speeds for Ultimate",
@@ -959,16 +981,6 @@
       "dateAdded": "2026-10-11",
       "description": "🥏 Ultimate Frisbee Training Program:",
       "creator": "Brian Nevison"
-    },
-    {
-      "id": "how-to-use-the-hesitation-move-in-ultimate-frisbee",
-      "title": "How to Use the Hesitation Move in Ultimate Frisbee",
-      "embedURL": "https://www.youtube.com/watch?v=wXxwI8fXXxs",
-      "platform": "youtube",
-      "category": "strategy",
-      "durationSeconds": 63,
-      "dateAdded": "2026-10-11",
-      "creator": "Eric Deng"
     },
     {
       "id": "15-minutes-of-the-best-layout-goals-from-the-2026-season",
