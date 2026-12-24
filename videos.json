@@ -1,5 +1,5 @@
 {
-  "version": "2026.12.22",
+  "version": "2026.12.24",
   "creators": {
     "Advanced Ultimate Coaching": {
       "avatar": "https://yt3.ggpht.com/UKtPzmWacUkMpENk5ZZVfSVoGLwal5TUek6NB0wl0wcU6IQeG5B1FvBV6DaOB2RErzcFTSHZ=s240-c-k-c0x00ffffff-no-rj"
@@ -54,6 +54,28 @@
     }
   },
   "videos": [
+    {
+      "id": "11-must-see-highlights-from-college-nationals",
+      "title": "11 Must-See Highlights from College Nationals",
+      "embedURL": "https://www.youtube.com/watch?v=7T2E6J2c8Ao",
+      "platform": "youtube",
+      "category": "highlight",
+      "durationSeconds": 124,
+      "dateAdded": "2026-12-24",
+      "description": "On the eleventh day of college ultimate, we're looking back at some of the best plays from the last D-I College Championships, including some you might have…",
+      "creator": "Ultiworld"
+    },
+    {
+      "id": "the-championship-difference-maker-daniel-ritthaler-2026-seas",
+      "title": "The Championship Difference Maker! Daniel Ritthaler 2026 Season Highlights",
+      "embedURL": "https://www.youtube.com/watch?v=BTlu5h3KFeU",
+      "platform": "youtube",
+      "category": "highlight",
+      "durationSeconds": 447,
+      "dateAdded": "2026-12-24",
+      "description": "After earning All Defense Team honors in 2025, Daniel Ritthaler went to another level in 2026 as an offensive starter, and helped the Oakland Spiders win…",
+      "creator": "UFA"
+    },
     {
       "id": "he-can-throw-it-anywhere-alex-atkins-2026-season-highlights",
       "title": "He Can Throw It Anywhere! Alex Atkins 2026 Season Highlights",
@@ -959,28 +981,6 @@
       "dateAdded": "2026-10-18",
       "creator": "Eric Deng",
       "basics": 4
-    },
-    {
-      "id": "this-one-point-at-frisbee-worlds-had-everything",
-      "title": "This ONE Point at Frisbee Worlds Had EVERYTHING?!",
-      "embedURL": "https://www.youtube.com/watch?v=8r8XPQGdwBs",
-      "platform": "youtube",
-      "category": "highlight",
-      "durationSeconds": 220,
-      "dateAdded": "2026-10-14",
-      "description": "The 2026 World Ultimate Club Championships gave us some incredible frisbee moments, but this point between Sunder and Iznogood might have been the WILDEST of…",
-      "creator": "Ulti Von"
-    },
-    {
-      "id": "return-to-ultimate-frisbee-do-this",
-      "title": "Return to Ultimate Frisbee: Do This",
-      "embedURL": "https://www.youtube.com/watch?v=cRIYFiGVVbA",
-      "platform": "youtube",
-      "category": "strategy",
-      "durationSeconds": 121,
-      "dateAdded": "2026-10-11",
-      "description": "🥏 Ultimate Frisbee Training Program:",
-      "creator": "Brian Nevison"
     },
     {
       "id": "15-minutes-of-the-best-layout-goals-from-the-2026-season",
