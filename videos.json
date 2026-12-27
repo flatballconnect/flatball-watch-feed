@@ -1,5 +1,5 @@
 {
-  "version": "2026.12.24",
+  "version": "2026.12.27",
   "creators": {
     "Advanced Ultimate Coaching": {
       "avatar": "https://yt3.ggpht.com/UKtPzmWacUkMpENk5ZZVfSVoGLwal5TUek6NB0wl0wcU6IQeG5B1FvBV6DaOB2RErzcFTSHZ=s240-c-k-c0x00ffffff-no-rj"
@@ -54,6 +54,28 @@
     }
   },
   "videos": [
+    {
+      "id": "why-saying-no-can-help-your-ultimate-frisbee-training-gains",
+      "title": "Why saying NO can help your Ultimate Frisbee training gains",
+      "embedURL": "https://www.youtube.com/watch?v=s5yUSgFtGwg",
+      "platform": "youtube",
+      "category": "strategy",
+      "durationSeconds": 167,
+      "dateAdded": "2026-12-27",
+      "description": "Training Program for Ultimate:",
+      "creator": "Brian Nevison"
+    },
+    {
+      "id": "one-key-to-feeling-less-sore-after-ultimate-frisbee",
+      "title": "One Key to Feeling Less Sore after Ultimate Frisbee",
+      "embedURL": "https://www.youtube.com/watch?v=i8dQgIPTXTA",
+      "platform": "youtube",
+      "category": "strategy",
+      "durationSeconds": 41,
+      "dateAdded": "2026-12-27",
+      "description": "✅ Training Programs for Ultimate Frisbee:",
+      "creator": "Brian Nevison"
+    },
     {
       "id": "11-must-see-highlights-from-college-nationals",
       "title": "11 Must-See Highlights from College Nationals",
@@ -948,28 +970,6 @@
       "dateAdded": "2026-10-24",
       "description": "Club nationals is here!",
       "creator": "Ulti Von"
-    },
-    {
-      "id": "daily-knee-hip-mobility-series-for-ultimate-frisbee",
-      "title": "Daily Knee & Hip Mobility Series for Ultimate Frisbee",
-      "embedURL": "https://www.youtube.com/watch?v=_u6A2JsMqJU",
-      "platform": "youtube",
-      "category": "strategy",
-      "durationSeconds": 996,
-      "dateAdded": "2026-10-18",
-      "description": "✅ Less Pain, More Power for Ultimate Frisbee:",
-      "creator": "Brian Nevison"
-    },
-    {
-      "id": "how-canada-won-gold",
-      "title": "How Canada Won GOLD",
-      "embedURL": "https://www.youtube.com/watch?v=2ylwEyQLWoA",
-      "platform": "youtube",
-      "category": "strategy",
-      "durationSeconds": 64,
-      "dateAdded": "2026-10-18",
-      "description": "Do you want to be an elite thrower?",
-      "creator": "Rowan McDonnell"
     },
     {
       "id": "how-to-improve-your-forehand-accuracy-in-ultimate-frisbee",
