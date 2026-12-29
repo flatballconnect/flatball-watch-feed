@@ -1,5 +1,5 @@
 {
-  "version": "2026.12.27",
+  "version": "2026.12.29",
   "creators": {
     "Advanced Ultimate Coaching": {
       "avatar": "https://yt3.ggpht.com/UKtPzmWacUkMpENk5ZZVfSVoGLwal5TUek6NB0wl0wcU6IQeG5B1FvBV6DaOB2RErzcFTSHZ=s240-c-k-c0x00ffffff-no-rj"
@@ -54,6 +54,28 @@
     }
   },
   "videos": [
+    {
+      "id": "league-passing-leader-gordon-larson-2026-season-highlights",
+      "title": "League Passing Leader! Gordon Larson 2026 Season Highlights",
+      "embedURL": "https://www.youtube.com/watch?v=VpnTZq7YYMo",
+      "platform": "youtube",
+      "category": "highlight",
+      "durationSeconds": 566,
+      "dateAdded": "2026-12-29",
+      "description": "No player threw for more yards in 2026 than Gordon Larson .",
+      "creator": "UFA"
+    },
+    {
+      "id": "10-best-layout-goals-from-2026",
+      "title": "10 Best Layout Goals From 2026",
+      "embedURL": "https://www.youtube.com/watch?v=aXqWORAfMR8",
+      "platform": "youtube",
+      "category": "play",
+      "durationSeconds": 382,
+      "dateAdded": "2026-12-29",
+      "description": "Introducing the top 10 layout goals from the 2026 UFA season!",
+      "creator": "UFA"
+    },
     {
       "id": "why-saying-no-can-help-your-ultimate-frisbee-training-gains",
       "title": "Why saying NO can help your Ultimate Frisbee training gains",
@@ -948,28 +970,6 @@
       "dateAdded": "2026-10-25",
       "description": "Simón Ramírez Ortiz (Sai) played  for Vancouver Furious George in the 2026 Canadian Ultimate Championships Open final against Victoria Surf.",
       "creator": "Hive Ultimate"
-    },
-    {
-      "id": "universe-point-riot-vs-bent",
-      "title": "Universe Point: Riot vs. BENT",
-      "embedURL": "https://www.youtube.com/watch?v=JQc8rI-Po8c",
-      "platform": "youtube",
-      "category": "highlight",
-      "durationSeconds": 45,
-      "dateAdded": "2026-10-24",
-      "description": "Check out the universe point finish in this Women's Division Pool Play matchup between Seattle Riot and New York BENT at the 2026 Club National Championships!",
-      "creator": "Ultiworld"
-    },
-    {
-      "id": "can-anyone-stop-these-frisbee-champions",
-      "title": "Can ANYONE Stop These Frisbee Champions?!",
-      "embedURL": "https://www.youtube.com/watch?v=NTXJT2jTyPA",
-      "platform": "youtube",
-      "category": "highlight",
-      "durationSeconds": 812,
-      "dateAdded": "2026-10-24",
-      "description": "Club nationals is here!",
-      "creator": "Ulti Von"
     },
     {
       "id": "how-to-improve-your-forehand-accuracy-in-ultimate-frisbee",
