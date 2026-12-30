@@ -1,5 +1,5 @@
 {
-  "version": "2026.12.29",
+  "version": "2026.12.30",
   "creators": {
     "Advanced Ultimate Coaching": {
       "avatar": "https://yt3.ggpht.com/UKtPzmWacUkMpENk5ZZVfSVoGLwal5TUek6NB0wl0wcU6IQeG5B1FvBV6DaOB2RErzcFTSHZ=s240-c-k-c0x00ffffff-no-rj"
@@ -54,6 +54,28 @@
     }
   },
   "videos": [
+    {
+      "id": "wfdf-development-initiatives-2026-24-initiatives-global-impa",
+      "title": "WFDF Development Initiatives 2026 | 24 Initiatives. Global Impact.",
+      "embedURL": "https://www.youtube.com/watch?v=_gyXI4EELoA",
+      "platform": "youtube",
+      "category": "highlight",
+      "durationSeconds": 108,
+      "dateAdded": "2026-12-30",
+      "description": "24 development initiatives, 22 country-specific projects across 18 countries and two global initiatives.",
+      "creator": "WFDF"
+    },
+    {
+      "id": "all-gas-no-brakes-chad-yorgason-2026-season-highlights",
+      "title": "All gas, no brakes! Chad Yorgason 2026 Season Highlights",
+      "embedURL": "https://www.youtube.com/watch?v=dVFW2omhOGE",
+      "platform": "youtube",
+      "category": "highlight",
+      "durationSeconds": 833,
+      "dateAdded": "2026-12-30",
+      "description": "Chad Yorgason sprinted and powered his way to his second straight All-UFA selection with the Salt Lake Shred in 2026.",
+      "creator": "UFA"
+    },
     {
       "id": "league-passing-leader-gordon-larson-2026-season-highlights",
       "title": "League Passing Leader! Gordon Larson 2026 Season Highlights",
@@ -948,28 +970,6 @@
       "durationSeconds": 35,
       "dateAdded": "2026-10-25",
       "creator": "Eric Deng"
-    },
-    {
-      "id": "healthiest-most-effective-ultimate-frisbee-training-approach",
-      "title": "Healthiest (Most Effective) Ultimate Frisbee Training Approach",
-      "embedURL": "https://www.youtube.com/watch?v=vpeGvqLZ_j8",
-      "platform": "youtube",
-      "category": "strategy",
-      "durationSeconds": 162,
-      "dateAdded": "2026-10-25",
-      "description": "Ultimate Frisbee Training:",
-      "creator": "Brian Nevison"
-    },
-    {
-      "id": "sim-n-ram-rez-ortiz-breaks-down-furious-george-s-dominator-c",
-      "title": "Simón Ramírez Ortiz Breaks Down Furious George's Dominator | CUC 2026 Final",
-      "embedURL": "https://www.youtube.com/watch?v=38Z8sp0BekQ",
-      "platform": "youtube",
-      "category": "strategy",
-      "durationSeconds": 407,
-      "dateAdded": "2026-10-25",
-      "description": "Simón Ramírez Ortiz (Sai) played  for Vancouver Furious George in the 2026 Canadian Ultimate Championships Open final against Victoria Surf.",
-      "creator": "Hive Ultimate"
     },
     {
       "id": "how-to-improve-your-forehand-accuracy-in-ultimate-frisbee",
