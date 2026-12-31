@@ -1,5 +1,5 @@
 {
-  "version": "2026.12.30",
+  "version": "2026.12.31",
   "creators": {
     "Advanced Ultimate Coaching": {
       "avatar": "https://yt3.ggpht.com/UKtPzmWacUkMpENk5ZZVfSVoGLwal5TUek6NB0wl0wcU6IQeG5B1FvBV6DaOB2RErzcFTSHZ=s240-c-k-c0x00ffffff-no-rj"
@@ -54,6 +54,27 @@
     }
   },
   "videos": [
+    {
+      "id": "top-plays-from-the-2026-usau-club-regular-season",
+      "title": "Top plays from the 2026 USAU Club regular season!",
+      "embedURL": "https://www.youtube.com/watch?v=wDTeAMxariE",
+      "platform": "youtube",
+      "category": "highlight",
+      "durationSeconds": 71,
+      "dateAdded": "2026-12-31",
+      "creator": "Ultiworld"
+    },
+    {
+      "id": "10-best-defensive-plays-from-the-2026-season",
+      "title": "10 Best Defensive Plays From The 2026 Season",
+      "embedURL": "https://www.youtube.com/watch?v=jYQSLnCFkxk",
+      "platform": "youtube",
+      "category": "highlight",
+      "durationSeconds": 409,
+      "dateAdded": "2026-12-31",
+      "description": "The 10 most thrilling defensive plays from the 2026 season!",
+      "creator": "UFA"
+    },
     {
       "id": "wfdf-development-initiatives-2026-24-initiatives-global-impa",
       "title": "WFDF Development Initiatives 2026 | 24 Initiatives. Global Impact.",
@@ -949,27 +970,6 @@
       "dateAdded": "2026-10-26",
       "description": "Check out highlights from Day 2 of the 2026 Club Championships, presented by Spin Ultimate!",
       "creator": "Ultiworld"
-    },
-    {
-      "id": "best-of-club-nationals-pool-play-2026",
-      "title": "Best Of Club Nationals Pool Play 2026",
-      "embedURL": "https://www.youtube.com/watch?v=fnGW6DqjU7o",
-      "platform": "youtube",
-      "category": "highlight",
-      "durationSeconds": 232,
-      "dateAdded": "2026-10-25",
-      "description": "Check out highlights from Day 1 of the 2026 Club Championships!",
-      "creator": "Ultiworld"
-    },
-    {
-      "id": "improve-your-top-speed-for-ultimate-frisbee",
-      "title": "Improve Your Top Speed For Ultimate Frisbee",
-      "embedURL": "https://www.youtube.com/watch?v=JnwVrUZwDAY",
-      "platform": "youtube",
-      "category": "strategy",
-      "durationSeconds": 35,
-      "dateAdded": "2026-10-25",
-      "creator": "Eric Deng"
     },
     {
       "id": "how-to-improve-your-forehand-accuracy-in-ultimate-frisbee",
