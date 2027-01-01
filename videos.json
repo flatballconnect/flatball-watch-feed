@@ -1,5 +1,5 @@
 {
-  "version": "2026.12.31",
+  "version": "2027.01.01",
   "creators": {
     "Advanced Ultimate Coaching": {
       "avatar": "https://yt3.ggpht.com/UKtPzmWacUkMpENk5ZZVfSVoGLwal5TUek6NB0wl0wcU6IQeG5B1FvBV6DaOB2RErzcFTSHZ=s240-c-k-c0x00ffffff-no-rj"
@@ -54,6 +54,27 @@
     }
   },
   "videos": [
+    {
+      "id": "check-out-the-top-plays-of-the-2026-world-ultimate-club-cham",
+      "title": "Check out the top plays of the 2026 World Ultimate Club Championships!",
+      "embedURL": "https://www.youtube.com/watch?v=7I7vi9qzNy8",
+      "platform": "youtube",
+      "category": "highlight",
+      "durationSeconds": 127,
+      "dateAdded": "2027-01-01",
+      "creator": "Ultiworld"
+    },
+    {
+      "id": "wishing-for-more-hammers-in-the-2027-college-season",
+      "title": "Wishing for more Hammers in the 2027 College season!",
+      "embedURL": "https://www.youtube.com/watch?v=7AKSJkM48Ag",
+      "platform": "youtube",
+      "category": "highlight",
+      "durationSeconds": 20,
+      "dateAdded": "2027-01-01",
+      "description": "About Ultiworld: The premier source for Ultimate frisbee highlights, news, analysis, and a live weekly podcast, Tuesdays at 12PM EST.",
+      "creator": "Ultiworld"
+    },
     {
       "id": "top-plays-from-the-2026-usau-club-regular-season",
       "title": "Top plays from the 2026 USAU Club regular season!",
@@ -947,28 +968,6 @@
       "durationSeconds": 208,
       "dateAdded": "2026-10-28",
       "description": "Check out highlights from the Finals of the 2026 Club Championships, presented by Spin Ultimate!",
-      "creator": "Ultiworld"
-    },
-    {
-      "id": "best-of-club-nationals-semifinals-2026",
-      "title": "Best Of Club Nationals Semifinals 2026",
-      "embedURL": "https://www.youtube.com/watch?v=cGpgrYMIqU8",
-      "platform": "youtube",
-      "category": "highlight",
-      "durationSeconds": 215,
-      "dateAdded": "2026-10-27",
-      "description": "Check out highlights from the Semifinals of the 2026 Club Championships, presented by Spin Ultimate!",
-      "creator": "Ultiworld"
-    },
-    {
-      "id": "best-of-club-nationals-bracket-play-2026",
-      "title": "Best Of Club Nationals Bracket Play 2026",
-      "embedURL": "https://www.youtube.com/watch?v=z8zqdlmzmGA",
-      "platform": "youtube",
-      "category": "highlight",
-      "durationSeconds": 234,
-      "dateAdded": "2026-10-26",
-      "description": "Check out highlights from Day 2 of the 2026 Club Championships, presented by Spin Ultimate!",
       "creator": "Ultiworld"
     },
     {
