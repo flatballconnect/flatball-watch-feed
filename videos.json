@@ -1,5 +1,5 @@
 {
-  "version": "2027.01.01",
+  "version": "2027.01.02",
   "creators": {
     "Advanced Ultimate Coaching": {
       "avatar": "https://yt3.ggpht.com/UKtPzmWacUkMpENk5ZZVfSVoGLwal5TUek6NB0wl0wcU6IQeG5B1FvBV6DaOB2RErzcFTSHZ=s240-c-k-c0x00ffffff-no-rj"
@@ -54,6 +54,27 @@
     }
   },
   "videos": [
+    {
+      "id": "watch-the-wul-title-game-rematch",
+      "title": "Watch the WUL title game rematch",
+      "embedURL": "https://www.youtube.com/watch?v=ToB3BrPUlHo",
+      "platform": "youtube",
+      "category": "highlight",
+      "durationSeconds": 21,
+      "dateAdded": "2027-01-02",
+      "description": "Seattle beat San Diego 13–8 for the 2026 title.",
+      "creator": "WUL"
+    },
+    {
+      "id": "top-plays-from-the-2026-usau-club-championships",
+      "title": "Top plays from the 2026 USAU Club Championships!",
+      "embedURL": "https://www.youtube.com/watch?v=BnIeKW50NqY",
+      "platform": "youtube",
+      "category": "highlight",
+      "durationSeconds": 95,
+      "dateAdded": "2027-01-02",
+      "creator": "Ultiworld"
+    },
     {
       "id": "check-out-the-top-plays-of-the-2026-world-ultimate-club-cham",
       "title": "Check out the top plays of the 2026 World Ultimate Club Championships!",
@@ -947,27 +968,6 @@
       "durationSeconds": 293,
       "dateAdded": "2026-10-30",
       "description": "Check out our interview with Presten Berg of Oregon Scorch on our studio show, Inside Out!",
-      "creator": "Ultiworld"
-    },
-    {
-      "id": "raleigh-ring-of-fire-are-back-on-top-of-the-ultimate-world",
-      "title": "Raleigh Ring of Fire are back on top of the ultimate world!",
-      "embedURL": "https://www.youtube.com/watch?v=L25KPvEQDuc",
-      "platform": "youtube",
-      "category": "highlight",
-      "durationSeconds": 47,
-      "dateAdded": "2026-10-29",
-      "creator": "Ultiworld"
-    },
-    {
-      "id": "best-of-club-nationals-finals-2026",
-      "title": "Best Of Club Nationals Finals 2026",
-      "embedURL": "https://www.youtube.com/watch?v=xTOAPoBsgPo",
-      "platform": "youtube",
-      "category": "highlight",
-      "durationSeconds": 208,
-      "dateAdded": "2026-10-28",
-      "description": "Check out highlights from the Finals of the 2026 Club Championships, presented by Spin Ultimate!",
       "creator": "Ultiworld"
     },
     {
